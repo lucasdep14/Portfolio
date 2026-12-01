@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="nl-BE" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dakwerken VDS | Platte daken, Hellende daken &amp; Koper-, Lood- en Zinkwerk</title>
+  <meta name="description" content="Dakwerken VDS (Knokke-Heist) – Opgericht in 2018 met bijna 20 jaar ervaring. Specialist in platte daken, hellende daken en koper-, lood- en zinkwerk. Vraag vrijblijvend een offerte aan." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            vds: {
+              black: '#0D0D0F',
+              charcoal: '#16171B',
+              slate: '#22242A',
+              red: '#E62B25',
+              redDark: '#C41E19',
+              chalk: '#F6F6F4',
+              border: '#E1E1DD'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .blueprint-grid {
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 36px 36px;
+    }
+    .vds-shadow-text {
+      text-shadow: 3px 3px 0 #E62B25;
+    }
+    .vds-shadow-text-sm {
+      text-shadow: 2px 2px 0 #E62B25;
+    }
+  </style>
+</head>
+<body class="bg-vds-chalk text-vds-black antialiased selection:bg-vds-red selection:text-white">
+
+  <!-- TOPBAR -->
+  <div class="bg-vds-black text-white border-b border-white/10 text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 text-gray-300">
+        <span class="inline-block w-2 h-2 rounded-full bg-vds-red"></span>
+        <span class="font-medium">Dorpsstraat 50, 8300 Knokke-Heist</span>
+      </div>
+      <div class="flex items-center gap-4 sm:gap-6 font-semibold">
+        <a href="tel:+32495148793" class="inline-flex items-center gap-1.5 text-white hover:text-vds-red transition-colors">
+          <svg class="w-4 h-4 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+          </svg>
+          <span>+32 495 14 87 93</span>
+        </a>
+        <a href="mailto:info@dakwerkenvds.be" class="hidden sm:inline-flex items-center gap-1.5 text-gray-200 hover:text-vds-red transition-colors">
+          <svg class="w-4 h-4 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+          </svg>
+          <span>info@dakwerkenvds.be</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOOFDNAVIGATIE -->
+  <header class="sticky top-0 z-40 bg-vds-charcoal/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3.5 group focus:outline-none" aria-label="Dakwerken VDS Home">
+        <div class="w-12 h-12 rounded-lg bg-vds-black border border-white/15 flex items-center justify-center relative overflow-hidden shrink-0">
+          <svg viewBox="0 0 100 100" class="w-11 h-11" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="11" fill="#FFFFFF"/>
+            <line x1="29" y1="10" x2="36" y2="8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            <line x1="28" y1="20" x2="35" y2="23" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            <line x1="22" y1="28" x2="26" y2="35" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            <line x1="12" y1="30" x2="12" y2="38" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            <polyline points="48,8 73,31 73,16 84,16 84,41 94,50" stroke="#E62B25" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter"/>
+            <text x="51" y="76" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="31" letter-spacing="-1" fill="#E62B25">VDS</text>
+            <text x="48" y="73" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="31" letter-spacing="-1" fill="#FFFFFF">VDS</text>
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <div class="flex items-baseline gap-1.5">
+            <span class="font-display text-white font-bold text-xl tracking-tight">DAKWERKEN VDS</span>
+          </div>
+          <p class="text-[11px] font-bold uppercase tracking-[0.16em] text-gray-300">
+            Algemene <span class="text-vds-red">Dakwerken</span>
+          </p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-gray-200">
+        <a href="#diensten" class="hover:text-white transition-colors py-2">Diensten</a>
+        <a href="#over-ons" class="hover:text-white transition-colors py-2">Over ons</a>
+        <a href="#partners" class="hover:text-white transition-colors py-2">Onze partners</a>
+        <a href="#contact" class="hover:text-white transition-colors py-2">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="inline-flex items-center gap-2 bg-vds-red hover:bg-vds-redDark text-white font-bold text-sm px-4 sm:px-5 py-3 rounded-lg transition-all shadow-lg shadow-vds-red/20">
+          <span>Offerte aanvragen</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+          </svg>
+        </a>
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-lg text-gray-200 hover:bg-white/10 focus:outline-none" aria-label="Menu openen">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-vds-black border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
+      <a href="#diensten" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-white/5 font-semibold">Onze Diensten</a>
+      <a href="#over-ons" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-white/5 font-semibold">Over Dakwerken VDS</a>
+      <a href="#partners" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-white/5 font-semibold">Onze Partners</a>
+      <a href="#contact" class="block px-3 py-2.5 rounded-lg text-gray-200 hover:bg-white/5 font-semibold">Contact &amp; Offerte</a>
+      <div class="pt-2 border-t border-white/10 flex flex-col gap-2">
+        <a href="tel:+32495148793" class="flex items-center justify-center gap-2 w-full py-3 rounded-lg bg-white/10 text-white font-bold">
+          Bel direct: +32 495 14 87 93
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTIE -->
+  <section class="relative bg-vds-black text-white blueprint-grid overflow-hidden border-b-4 border-vds-red">
+    <svg class="hidden lg:block absolute right-0 top-0 h-full w-1/2 pointer-events-none opacity-20" viewBox="0 0 600 600" fill="none">
+      <polyline points="80,20 340,260 340,120 430,120 430,340 580,480" stroke="#E62B25" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-md bg-white/5 border border-white/15 text-xs sm:text-sm font-bold uppercase tracking-wider text-gray-200">
+            <span class="w-2.5 h-2.5 bg-vds-red inline-block"></span>
+            Knokke-Heist &amp; Regio &bull; Bijna 20 jaar ervaring
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.08]">
+            Nieuw dak nodig? Kijk wat we voor <span class="text-white vds-shadow-text">jou</span> kunnen <span class="text-vds-red">betekenen.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-gray-300 max-w-2xl leading-relaxed">
+            <strong class="text-white">Dakwerken VDS</strong> is een jong bedrijf dat is opgericht in 2018 maar met zijn bijna 20 jaar ervaring komen ze zeker geen kennis te kort om u van nodige vakkennis te laten profiteren. Om de werken tot een goed einde te brengen werken wij enkel met de producten van de beste kwaliteit.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
+            <a href="#contact" class="inline-flex items-center justify-center gap-2.5 bg-vds-red hover:bg-vds-redDark text-white font-extrabold px-7 py-4 rounded-lg text-base transition-all shadow-xl shadow-vds-red/25">
+              <span>Vraag vrijblijvend een offerte</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3" />
+              </svg>
+            </a>
+            <a href="tel:+32495148793" class="inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-bold px-6 py-4 rounded-lg text-base transition-colors">
+              <svg class="w-5 h-5 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <span>+32 495 14 87 93</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-vds-charcoal border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl relative">
+            <div class="absolute top-0 right-0 w-24 h-1.5 bg-vds-red rounded-tr-2xl"></div>
+            
+            <div class="bg-vds-black rounded-xl p-6 border border-white/10 mb-6 flex flex-col items-center text-center relative overflow-hidden">
+              <svg viewBox="0 0 320 155" class="w-full max-w-[260px] h-auto" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="22" r="22" fill="#FFFFFF"/>
+                <line x1="53" y1="14" x2="66" y2="10" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                <line x1="51" y1="30" x2="64" y2="34" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                <line x1="41" y1="43" x2="49" y2="55" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                <line x1="24" y1="49" x2="24" y2="63" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                <line x1="8" y1="44" x2="2" y2="56" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+                
+                <polyline points="175,6 238,58 238,24 264,24 264,80 302,112" stroke="#E62B25" stroke-width="8" stroke-linecap="square" stroke-linejoin="miter"/>
+                
+                <text x="155" y="109" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="68" letter-spacing="-2" fill="#E62B25">VDS</text>
+                <text x="149" y="104" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="68" letter-spacing="-2" fill="#FFFFFF">VDS</text>
+                
+                <text x="128" y="131" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14" letter-spacing="4" fill="#FFFFFF">ALGEMENE</text>
+                <text x="184" y="149" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="14" letter-spacing="4" fill="#E62B25">DAKWERKEN</text>
+              </svg>
+            </div>
+
+            <div class="p-4 rounded-xl bg-vds-black/70 border border-white/10 mb-5">
+              <p class="text-xs font-extrabold uppercase tracking-wider text-vds-red mb-1">
+                Afspraak ter plaatse
+              </p>
+              <p class="text-sm font-bold text-white leading-snug">
+                WENST U EEN AFSPRAAK TER PLAATSE? AARZEL DAN NIET OM ONS TE CONTACTEREN
+              </p>
+            </div>
+
+            <div class="space-y-2.5 text-sm">
+              <div class="flex items-center justify-between text-gray-300">
+                <span>Adres:</span>
+                <span class="text-white font-semibold">Dorpsstraat 50, 8300 Knokke-Heist</span>
+              </div>
+              <div class="flex items-center justify-between text-gray-300">
+                <span>Telefoon:</span>
+                <a href="tel:+32495148793" class="text-white font-semibold hover:text-vds-red transition-colors">+32 495 14 87 93</a>
+              </div>
+              <div class="flex items-center justify-between text-gray-300">
+                <span>E-mail:</span>
+                <a href="mailto:info@dakwerkenvds.be" class="text-white font-semibold hover:text-vds-red transition-colors">info@dakwerkenvds.be</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- KERNPIJLERS -->
+  <section class="bg-white border-b border-vds-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-7">
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-lg bg-vds-black text-white flex items-center justify-center shrink-0 font-display font-bold text-lg border-b-2 border-vds-red">
+            20+
+          </div>
+          <div>
+            <p class="font-extrabold text-sm text-vds-black">Bijna 20 jaar ervaring</p>
+            <p class="text-xs text-gray-600">Opgericht in 2018 met diepgaande vakkennis</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-lg bg-vds-black text-white flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-extrabold text-sm text-vds-black">Beste kwaliteitsproducten</p>
+            <p class="text-xs text-gray-600">Enkel duurzame materialen van topmerken</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-lg bg-vds-black text-white flex items-center justify-center shrink-0">
+            <svg class="w-6 h-6 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+          </div>
+          <div>
+            <p class="font-extrabold text-sm text-vds-black">Persoonlijk plaatsbezoek</p>
+            <p class="text-xs text-gray-600">Vrijblijvende offerte aan scherpe prijzen</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DE 3 EXACTE DIENSTEN -->
+  <section id="diensten" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+      <div>
+        <span class="text-vds-red font-extrabold text-xs uppercase tracking-[0.2em]">Onze Specialisaties</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold text-vds-black tracking-tight mt-1">
+          Onze 3 kernactiviteiten in dakwerken
+        </h2>
+      </div>
+      <p class="text-gray-600 max-w-md text-sm sm:text-base">
+        Selecteer een dienst om onze technische opbouw, werkwijze en kwaliteitsmaterialen te bekijken.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-3 sm:gap-4 mb-8" role="tablist">
+      <button type="button" data-service="platte-daken" class="service-tab text-left p-5 rounded-xl border-2 border-vds-black bg-vds-black text-white font-bold transition-all cursor-pointer shadow-md">
+        <span class="block text-xs uppercase tracking-wider text-vds-red font-extrabold mb-1">01 / Waterdichting &amp; Isolatie</span>
+        <span class="font-display text-xl">Platte daken</span>
+      </button>
+
+      <button type="button" data-service="hellende-daken" class="service-tab text-left p-5 rounded-xl border-2 border-vds-border bg-white text-vds-black hover:border-vds-black font-bold transition-all cursor-pointer">
+        <span class="block text-xs uppercase tracking-wider text-gray-400 font-extrabold mb-1">02 / Pannen, Leien &amp; Timmer</span>
+        <span class="font-display text-xl">Hellende daken</span>
+      </button>
+
+      <button type="button" data-service="koper-lood-zink" class="service-tab text-left p-5 rounded-xl border-2 border-vds-border bg-white text-vds-black hover:border-vds-black font-bold transition-all cursor-pointer">
+        <span class="block text-xs uppercase tracking-wider text-gray-400 font-extrabold mb-1">03 / Goten &amp; Maatwerk</span>
+        <span class="font-display text-xl">Koper, Lood- en zinkwerk</span>
+      </button>
+    </div>
+
+    <div id="service-detail-panel" class="bg-white rounded-2xl border border-vds-border shadow-sm overflow-hidden">
+    </div>
+  </section>
+
+  <!-- OVER ONS SECTIE -->
+  <section id="over-ons" class="py-16 sm:py-24 bg-vds-black text-white border-y border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        
+        <div class="lg:col-span-6 space-y-6">
+          <span class="inline-block px-3 py-1 rounded bg-vds-red/15 border border-vds-red/40 text-vds-red font-extrabold text-xs uppercase tracking-widest">
+            Over Dakwerken VDS
+          </span>
+          <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight leading-tight">
+            Jong bedrijf sinds 2018, met <span class="text-vds-red">bijna 20 jaar</span> vakmanschap op het dak.
+          </h2>
+          <p class="text-gray-200 text-base sm:text-lg leading-relaxed">
+            Dakwerken VDS is een jong bedrijf dat is opgericht in 2018 maar met zijn bijna 20 jaar ervaring komen ze zeker geen kennis te kort om u van nodige vakkennis te laten profiteren. Om de werken tot een goed einde te brengen werken wij enkel met de producten van de beste kwaliteit.
+          </p>
+          <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+            Vanuit onze uitvalsbasis in Knokke-Heist staan wij particulieren en bedrijven bij met eerlijk advies, grondige dakinspecties en een verzorgde uitvoering tot in het kleinste detail.
+          </p>
+
+          <div class="p-5 rounded-xl bg-vds-charcoal border-l-4 border-vds-red">
+            <p class="text-sm sm:text-base font-extrabold text-white tracking-wide">
+              WENST U EEN AFSPRAAK TER PLAATSE? AARZEL DAN NIET OM ONS TE CONTACTEREN
+            </p>
+            <div class="mt-4 flex flex-wrap gap-3">
+              <a href="tel:+32495148793" class="inline-flex items-center gap-2 bg-vds-red hover:bg-vds-redDark text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-lg transition-colors">
+                Bel +32 495 14 87 93
+              </a>
+              <a href="#contact" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 text-white font-bold text-xs sm:text-sm px-4 py-2.5 rounded-lg transition-colors">
+                Contactgegevens
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6">
+          <div class="bg-vds-charcoal border border-white/15 rounded-2xl p-6 sm:p-8 shadow-2xl">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-gray-400">Kwaliteitsopbouw VDS</span>
+              <span class="text-xs font-bold text-vds-red">Duurzaam &amp; Waterdicht</span>
+            </div>
+
+            <svg viewBox="0 0 560 320" class="w-full h-auto rounded-xl bg-vds-black border border-white/10" xmlns="http://www.w3.org/2000/svg">
+              <line x1="0" y1="275" x2="560" y2="275" stroke="#2D3039" stroke-width="2"/>
+              <polygon points="40,210 220,75 220,105 65,222" fill="#23252B" stroke="#FFFFFF" stroke-width="2"/>
+              <polyline points="35,206 220,68" stroke="#E62B25" stroke-width="7" stroke-linecap="round"/>
+              <rect x="175" y="45" width="32" height="58" fill="#1C1E24" stroke="#FFFFFF" stroke-width="2"/>
+              <rect x="171" y="40" width="40" height="6" fill="#E62B25"/>
+              <polyline points="171,103 211,103" stroke="#E62B25" stroke-width="4"/>
+              <rect x="220" y="165" width="290" height="22" fill="#23252B" stroke="#FFFFFF" stroke-width="2"/>
+              <line x1="220" y1="162" x2="512" y2="162" stroke="#E62B25" stroke-width="6"/>
+              <rect x="502" y="146" width="12" height="20" fill="#E62B25"/>
+              <rect x="52" y="218" width="14" height="10" rx="2" fill="#9CA3AF"/>
+              <rect x="56" y="228" width="6" height="47" fill="#9CA3AF"/>
+
+              <circle cx="120" cy="142" r="5" fill="#E62B25"/>
+              <line x1="120" y1="142" x2="75" y2="95" stroke="#E62B25" stroke-width="1.5"/>
+              <text x="22" y="88" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11" fill="#FFFFFF">HELLEND DAK</text>
+              <text x="22" y="102" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="10" fill="#9CA3AF">Pannen, leien &amp; isolatie</text>
+
+              <circle cx="365" cy="162" r="5" fill="#E62B25"/>
+              <line x1="365" y1="162" x2="365" y2="112" stroke="#E62B25" stroke-width="1.5"/>
+              <text x="305" y="96" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11" fill="#FFFFFF">PLAT DAK</text>
+              <text x="305" y="110" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="10" fill="#9CA3AF">EPDM, roofing &amp; opstanden</text>
+
+              <circle cx="59" cy="245" r="5" fill="#E62B25"/>
+              <line x1="59" y1="245" x2="115" y2="245" stroke="#E62B25" stroke-width="1.5"/>
+              <text x="122" y="243" font-family="Plus Jakarta Sans, sans-serif" font-weight="700" font-size="11" fill="#FFFFFF">KOPER, LOOD &amp; ZINKWERK</text>
+              <text x="122" y="257" font-family="Plus Jakarta Sans, sans-serif" font-weight="500" font-size="10" fill="#9CA3AF">Waterdichte goten &amp; aansluitingen</text>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ONZE PARTNERS & SOCIALE MEDIA -->
+  <section id="partners" class="py-16 sm:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="text-vds-red font-extrabold text-xs uppercase tracking-[0.2em]">Kwaliteitsgarantie</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-bold text-vds-black tracking-tight mt-1">
+        Onze partners
+      </h2>
+      <p class="text-gray-600 mt-3 text-sm sm:text-base">
+        Om de werken tot een goed einde te brengen werken wij enkel met producten van de beste kwaliteit en gerenommeerde dakfabrikanten.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mb-14">
+      
+
+      <div class="bg-white border border-vds-border hover:border-vds-black rounded-2xl p-6 flex flex-col items-center justify-center text-center transition-colors">
+        <span class="font-display font-bold text-xl sm:text-2xl tracking-tight text-vds-black">KORAMIC</span>
+        <span class="text-xs text-gray-500 mt-1 font-medium">Keramische dakpannen</span>
+      </div>
+
+
+      <div class="bg-white border border-vds-border hover:border-vds-black rounded-2xl p-6 flex flex-col items-center justify-center text-center transition-colors">
+        <span class="font-display font-bold text-xl sm:text-2xl tracking-tight text-vds-black">RECTICEL</span>
+        <span class="text-xs text-gray-500 mt-1 font-medium">Hoogwaardige dakisolatie</span>
+      </div>
+    </div>
+
+    <div class="bg-white border border-vds-border rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div>
+        <span class="text-xs font-extrabold uppercase tracking-wider text-vds-red">Blijf op de hoogte van onze werven</span>
+        <h3 class="font-display text-xl sm:text-2xl font-bold text-vds-black mt-0.5">
+          Volg ons op sociale media
+        </h3>
+        <p class="text-sm text-gray-600 mt-1">
+          Bekijk recente realisaties en projecten van Dakwerken VDS op Facebook en Instagram.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 w-full sm:w-auto">
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-vds-black hover:bg-vds-red text-white font-bold text-sm transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+          </svg>
+          <span>Facebook</span>
+        </a>
+
+        <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial inline-flex items-center justify-center gap-2.5 px-5 py-3.5 rounded-xl bg-vds-chalk hover:bg-vds-black hover:text-white border border-vds-border text-vds-black font-bold text-sm transition-colors">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+          <span>Instagram</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTIE (3 ACTIEKAARTEN NAAST ELKAAR) -->
+  <section id="contact" class="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="bg-vds-black text-white rounded-3xl p-8 sm:p-12 lg:p-14 shadow-2xl border border-white/10 relative overflow-hidden">
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-vds-red"></div>
+
+      <div class="max-w-3xl mb-10 sm:mb-12">
+        <span class="inline-block px-3 py-1 rounded bg-vds-red text-white font-extrabold text-xs uppercase tracking-widest mb-4">
+          Direct Contact &amp; Plaatsbezoek
+        </span>
+        <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight leading-tight text-white">
+          Vraag vrijblijvend een offerte en word verrast door onze scherpe prijzen
+        </h2>
+        <p class="text-gray-300 text-base sm:text-lg mt-4 leading-relaxed">
+          Wenst u een afspraak ter plaatse of advies over uw dakwerken? Bel of mail ons rechtstreeks.
+        </p>
+      </div>
+
+      <!-- 3 Actiekaarten naast elkaar -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        
+        <!-- Kaart 1: Bellen -->
+        <div class="bg-vds-charcoal border border-white/15 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-vds-red/15 border border-vds-red/40 flex items-center justify-center text-vds-red mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+            </div>
+            <span class="block text-xs font-extrabold uppercase tracking-wider text-gray-400">Telefonisch contact</span>
+            <h3 class="font-display text-2xl font-bold text-white mt-1">+32 495 14 87 93</h3>
+            <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+              Bel ons rechtstreeks om uw dakwerken te bespreken of een afspraak ter plaatse in te plannen.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <a href="tel:+32495148793" class="w-full inline-flex items-center justify-center gap-2 bg-vds-red hover:bg-vds-redDark text-white font-extrabold text-sm sm:text-base py-4 px-5 rounded-xl transition-all shadow-lg shadow-vds-red/25">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <span>Bel +32 495 14 87 93</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kaart 2: E-mailen + Kopieerknop -->
+        <div class="bg-vds-charcoal border border-white/15 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-vds-red mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+              </svg>
+            </div>
+            <span class="block text-xs font-extrabold uppercase tracking-wider text-gray-400">E-mailadres</span>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-1 break-all">info@dakwerkenvds.be</h3>
+            <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+              Stuur ons een e-mail met uw vraag, adres en eventueel enkele foto's van uw dak.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10 space-y-2.5">
+            <a href="mailto:info@dakwerkenvds.be?subject=Offerteaanvraag%20Dakwerken%20VDS" class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-gray-100 text-vds-black font-extrabold text-sm sm:text-base py-3.5 px-5 rounded-xl transition-colors">
+              <svg class="w-5 h-5 text-vds-red shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+              </svg>
+              <span>Mail info@dakwerkenvds.be</span>
+            </a>
+            <button type="button" id="copy-email-btn" class="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/15 text-white font-bold text-xs sm:text-sm py-3 px-4 rounded-xl transition-colors cursor-pointer">
+              <svg class="w-4 h-4 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+              </svg>
+              <span id="copy-email-label">Kopieer e-mail</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Kaart 3: Locatie -->
+        <div class="bg-vds-charcoal border border-white/15 rounded-2xl p-6 sm:p-7 flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-vds-red mb-5">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+            </div>
+            <span class="block text-xs font-extrabold uppercase tracking-wider text-gray-400">Locatie</span>
+            <h3 class="font-display text-2xl font-bold text-white mt-1">Dorpsstraat 50</h3>
+            <p class="text-base font-bold text-gray-200">8300 Knokke-Heist</p>
+            <p class="text-sm text-gray-300 mt-2 leading-relaxed">
+              Actief in Knokke-Heist en ruime omgeving voor plaatsbezoeken en dakwerken.
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <a href="https://maps.google.com/?q=Dorpsstraat+50,+8300+Knokke-Heist" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/15 border border-white/20 text-white font-extrabold text-sm sm:text-base py-4 px-5 rounded-xl transition-colors">
+              <span>Open route in Google Maps</span>
+              <svg class="w-4 h-4 text-vds-red" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-vds-black text-gray-400 border-t-4 border-vds-red">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-white/10">
+        <div class="space-y-3">
+          <div class="flex items-baseline gap-2">
+            <span class="font-display text-white font-bold text-2xl tracking-tight vds-shadow-text-sm">VDS</span>
+            <span class="text-white font-extrabold text-sm uppercase tracking-wider">Dakwerken VDS</span>
+          </div>
+          <p class="text-xs leading-relaxed text-gray-400">
+            Opgericht in 2018 met bijna 20 jaar ervaring. Wij staan garant voor kwaliteitsmaterialen en vakmanschap in platte daken, hellende daken en koper-, lood- en zinkwerk.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="text-white font-extrabold text-xs uppercase tracking-widest mb-3">Diensten</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#diensten" class="hover:text-white transition-colors">Platte daken</a></li>
+            <li><a href="#diensten" class="hover:text-white transition-colors">Hellende daken</a></li>
+            <li><a href="#diensten" class="hover:text-white transition-colors">Koper, Lood- en zinkwerk</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-extrabold text-xs uppercase tracking-widest mb-3">Snel naar</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#over-ons" class="hover:text-white transition-colors">Over Dakwerken VDS</a></li>
+            <li><a href="#partners" class="hover:text-white transition-colors">Onze partners</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Vrijblijvende offerte</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="text-white font-extrabold text-xs uppercase tracking-widest mb-3">Contactgegevens</h4>
+          <ul class="space-y-2 text-xs">
+            <li class="text-white font-bold">Dakwerken VDS</li>
+            <li>Dorpsstraat 50, 8300 Knokke-Heist</li>
+            <li>
+              <a href="tel:+32495148793" class="text-vds-red font-bold hover:underline">+32 495 14 87 93</a>
+            </li>
+            <li>
+              <a href="mailto:info@dakwerkenvds.be" class="hover:text-white transition-colors">info@dakwerkenvds.be</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+        <p>&copy; <span id="current-year"></span> Dakwerken VDS — Alle rechten voorbehouden.</p>
+        <p>dakwerkenvds.be &bull; Knokke-Heist</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const servicesData = {
+      'platte-daken': {
+        badge: '01 / Platte Daken',
+        title: 'Platte daken in EPDM, roofing & hoogwaardige isolatie',
+        description: 'Een plat dak vraagt om een 100% naadloze en duurzame waterdichting. Bij Dakwerken VDS plaatsen en renoveren wij platte daken voor woningen, aanbouwen en garages met enkel materialen van topkwaliteit.',
+        specs: [
+          'EPDM-rubberfolie (wortelvast, UV-bestendig en blijvend elastisch)',
+          'Meerlaagse bitumineuze dakafdichting (roofing)',
+          'Thermische dakisolatie (PIR-platen met afschot voor vlotte afwatering)',
+          'Waterdichte dakopstanden, lichtkoepels en dakrandafwerking'
+        ],
+        highlightTitle: 'Waterdichte bescherming op lange termijn',
+        highlightText: 'Met bijna 20 jaar praktijkervaring zorgen wij voor een verzorgde dakopbouw zonder stilstaand water of koudebruggen.'
+      },
+      'hellende-daken': {
+        badge: '02 / Hellende Daken',
+        title: 'Hellende daken: dakpannen, leien, onderdak & timmerwerk',
+        description: 'Of het nu gaat om nieuwbouw of een volledige dakrenovatie: wij vernieuwen en beschermen uw hellend dak tot in de nok, inclusief dampopen onderdakfolie en energiebesparende dakisolatie.',
+        specs: [
+          'Plaatsing en vernieuwing van kleipannen en betonpannen',
+          'Natuurleien en vezelcementleien met strakke afwerking',
+          'Daktimmerwerken, kepers, panlatten en waterkerend onderdak',
+          'Inbouw van dakramen (Velux) en isolatie langs binnen of buiten'
+        ],
+        highlightTitle: 'Sterk tegen weer en wind',
+        highlightText: 'Dankzij kwaliteitsproducten en een stormvaste verankering blijft uw hellend dak decennialang veilig en onderhoudsvriendelijk.'
+      },
+      'koper-lood-zink': {
+        badge: '03 / Koper, Lood- en Zinkwerk',
+        title: 'Koper, Lood- en zinkwerk op maat van uw woning',
+        description: 'De aansluitingen rond schoorstenen, muren en dakranden bepalen de waterdichtheid van het hele dak. Wij voeren al uw koper-, lood- en zinkwerken vakkundig en op maat uit.',
+        specs: [
+          'Plaatsen en vernieuwen van bakgoten, hanggoten en regenafvoerbuizen',
+          'Waterdichte lood- en zinkslabben rond schoorstenen en opstanden',
+          'Bekleding van dakkapellen, oversteken en zijwangen in zink of koper',
+          'Herstellingen van lekken aan bestaande goten en soldeernaden'
+        ],
+        highlightTitle: 'Ambachtelijk detailwerk',
+        highlightText: 'Nauwkeurig geplooid en gesoldeerd voor een strakke uitstraling en maximale bescherming tegen slagregen.'
+      }
+    };
+
+    const servicePanel = document.getElementById('service-detail-panel');
+    const serviceTabs = document.querySelectorAll('.service-tab');
+
+    function renderService(key) {
+      const s = servicesData[key];
+      if (!s) return;
+
+      servicePanel.innerHTML = `
+        <div class="grid lg:grid-cols-12">
+          <div class="lg:col-span-8 p-6 sm:p-10 space-y-5">
+            <span class="inline-block px-3 py-1 rounded bg-vds-red/10 text-vds-red font-extrabold text-xs uppercase tracking-wider">
+              ${s.badge}
+            </span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-vds-black tracking-tight">
+              ${s.title}
+            </h3>
+            <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+              ${s.description}
+            </p>
+            <div class="grid sm:grid-cols-2 gap-3 pt-2">
+              ${s.specs.map(item => `
+                <div class="flex items-start gap-2.5 p-3.5 rounded-lg bg-vds-chalk border border-vds-border">
+                  <span class="w-5 h-5 rounded bg-vds-black text-vds-red flex items-center justify-center text-xs font-black shrink-0 mt-0.5">&#10003;</span>
+                  <span class="text-xs sm:text-sm font-semibold text-vds-black">${item}</span>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 bg-vds-black text-white p-6 sm:p-10 flex flex-col justify-between border-t lg:border-t-0 lg:border-l border-vds-border">
+            <div class="space-y-4">
+              <div class="w-10 h-1 bg-vds-red"></div>
+              <h4 class="font-display text-lg font-bold text-white">${s.highlightTitle}</h4>
+              <p class="text-sm text-gray-300 leading-relaxed">${s.highlightText}</p>
+            </div>
+            <div class="pt-8 space-y-2.5">
+              <a href="#contact" class="block w-full text-center bg-vds-red hover:bg-vds-redDark text-white font-extrabold py-3.5 px-5 rounded-lg text-sm transition-colors">
+                Offerte voor ${s.badge.split('/')[1].trim().toLowerCase()}
+              </a>
+              <a href="tel:+32495148793" class="block w-full text-center bg-white/10 hover:bg-white/15 text-white font-bold py-3 px-5 rounded-lg text-xs transition-colors">
+                Bel +32 495 14 87 93
+              </a>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    serviceTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        serviceTabs.forEach(t => {
+          t.classList.remove('bg-vds-black', 'text-white', 'border-vds-black', 'shadow-md');
+          t.classList.add('bg-white', 'text-vds-black', 'border-vds-border');
+          t.querySelector('span').classList.remove('text-vds-red');
+          t.querySelector('span').classList.add('text-gray-400');
+        });
+        tab.classList.remove('bg-white', 'text-vds-black', 'border-vds-border');
+        tab.classList.add('bg-vds-black', 'text-white', 'border-vds-black', 'shadow-md');
+        tab.querySelector('span').classList.remove('text-gray-400');
+        tab.querySelector('span').classList.add('text-vds-red');
+
+        renderService(tab.dataset.service);
+      });
+    });
+
+    renderService('platte-daken');
+
+    const copyEmailBtn = document.getElementById('copy-email-btn');
+    const copyEmailLabel = document.getElementById('copy-email-label');
+
+    copyEmailBtn.addEventListener('click', () => {
+      navigator.clipboard.writeText('info@dakwerkenvds.be').then(() => {
+        copyEmailLabel.textContent = 'Gekopieerd naar klembord!';
+        setTimeout(() => {
+          copyEmailLabel.textContent = 'Kopieer e-mail';
+        }, 2000);
+      }).catch(() => {
+        const tempArea = document.createElement('textarea');
+        tempArea.value = 'info@dakwerkenvds.be';
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        copyEmailLabel.textContent = 'Gekopieerd naar klembord!';
+        setTimeout(() => {
+          copyEmailLabel.textContent = 'Kopieer e-mail';
+        }, 2000);
+      });
+    });
+  </script>
+</body>
+</html>

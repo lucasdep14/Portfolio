@@ -1,0 +1,13 @@
+
+.vds-shadow-text {
+    text-shadow: 3px 3px 0px #E62B25;
+}
+.vds-shadow-text-sm {
+    text-shadow: 2px 2px 0px #E62B25;
+}
+.blueprint-grid {
+    background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+    background-size: 44px 44px;
+}
