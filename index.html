@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lucas Depoortere — Webdesign & Zorgeloze Webhosting voor KMO's</title>
     <meta name="description" content="Handgemaakte websites in pure code en betrouwbare webhosting voor zelfstandigen en KMO's. Razendsnel, veilig en inclusief zorgeloos beheer.">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="css/style.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    </noscript>
+
+    <link rel="stylesheet" href="css/output.css">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 </head>
 <body class="bg-zinc-950 text-zinc-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
@@ -22,16 +22,16 @@
     <header class="sticky top-0 z-50 bg-zinc-950/85 backdrop-blur-md border-b border-zinc-900">
         <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
             <a href="#home" class="flex items-center gap-3 font-semibold text-lg tracking-tight hover:text-indigo-400 transition-colors">
-                <img src="images/logo.svg" alt="Lucas Depoortere Logo" class="w-8 h-8 rounded-lg shadow-sm">
+                <img src="images/logo.svg" alt="Lucas Depoortere Logo" width="32" height="32" class="w-8 h-8 rounded-lg shadow-sm">
                 <span>Lucas Depoortere<span class="text-indigo-500">.</span></span>
             </a>
-            <nav class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
+            <nav aria-label="Hoofdnavigatie" class="hidden md:flex items-center gap-7 text-sm text-zinc-400">
                 <a href="#over-mij" class="hover:text-zinc-100 transition-colors">Over mij</a>
                 <a href="#diensten" class="hover:text-zinc-100 transition-colors">Diensten</a>
                 <a href="#waarom-code" class="hover:text-zinc-100 transition-colors">Waarom Pure Code?</a>
                 <a href="#werkwijze" class="hover:text-zinc-100 transition-colors">Werkwijze</a>
                 <a href="#projecten" class="hover:text-zinc-100 transition-colors">Realisaties</a>
-                <a href="#contact" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg font-medium transition-all shadow-sm">Offerte & Contact</a>
+                <a href="#contact" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg font-medium transition-all shadow-sm">Offerte &amp; Contact</a>
             </nav>
             <a href="#contact" class="md:hidden px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-medium rounded-lg transition-all">
                 Contact
@@ -44,24 +44,36 @@
         <section id="over-mij" class="py-10 sm:py-16 px-6 max-w-6xl mx-auto">
             <div class="relative overflow-hidden rounded-3xl border border-zinc-800 bg-zinc-900 shadow-2xl">
                 <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[520px]">
-                    
+
                     <!-- FOTO -->
                     <div class="lg:col-span-5 relative h-80 sm:h-96 lg:h-auto overflow-hidden bg-zinc-950 flex items-center justify-center">
-                        <img src="images/Foto_Lucas.png" alt="Lucas Depoortere" class="w-full h-full object-cover object-[25%_top] filter brightness-95 contrast-105" onerror="this.onerror=null; this.src='images/logo.svg'; this.className='w-32 h-32 opacity-40 p-4'; fetchpriority ='high';">
+                        <picture class="w-full h-full">
+                            <source srcset="images/Foto_Lucas.webp" type="image/webp">
+                            <img
+                                src="images/Foto_Lucas.webp"
+                                alt="Lucas Depoortere"
+                                width="800"
+                                height="1000"
+                                fetchpriority="high"
+                                decoding="async"
+                                class="w-full h-full object-cover object-[25%_top] filter brightness-95 contrast-105"
+                                onerror="this.onerror=null; this.src='images/logo.svg'; this.className='w-32 h-32 opacity-40 p-4';"
+                            >
+                        </picture>
                         <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-transparent via-zinc-900/30 to-zinc-900 pointer-events-none"></div>
                     </div>
 
                     <!-- INFO -->
                     <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center relative z-10 bg-zinc-900/95 lg:bg-transparent">
-                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold mb-5 w-max">
-                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Student-Zelfstandige • Webdesign & Hosting
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold mb-5 w-max">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Student-Zelfstandige • Webdesign &amp; Hosting
                         </div>
-                        
+
                         <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-100 mb-4 leading-tight">
                             Razendsnelle websites.<br>
                             <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-indigo-300 to-cyan-400">Zorgeloos beheerd.</span>
                         </h1>
-                        
+
                         <p class="text-zinc-300 text-sm sm:text-base leading-relaxed mb-6">
                             Ik ben <strong>Lucas Depoortere</strong>. Als gedreven student-ondernemer help ik zelfstandigen en KMO's met handgemaakte websites in pure code. Geen trage, onveilige WordPress-templates of torenhoge agency-facturen, maar moderne sites die in <strong>minder dan 1 seconde laden</strong>, inclusief hosting, zakelijke e-mail en persoonlijk onderhoud.
                         </p>
@@ -69,17 +81,17 @@
                         <!-- OPLEIDING -->
                         <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-5 border-t border-zinc-800 text-xs mb-8">
                             <div class="bg-zinc-950/60 p-3 rounded-xl border border-zinc-800/60">
-                                <span class="block text-zinc-500 text-[11px] uppercase tracking-wider">Opleiding</span>
+                                <span class="block text-zinc-400 text-[11px] uppercase tracking-wider">Opleiding</span>
                                 <span class="font-semibold text-zinc-200">Toegepaste Informatica</span>
                                 <span class="block text-[11px] text-zinc-400 mt-0.5">Hogeschool VIVES</span>
                             </div>
                             <div class="bg-zinc-950/60 p-3 rounded-xl border border-zinc-800/60">
-                                <span class="block text-zinc-500 text-[11px] uppercase tracking-wider">Specialisatie</span>
-                                <span class="font-semibold text-indigo-400">Cybersecurity & Infrastructuur</span>
+                                <span class="block text-zinc-400 text-[11px] uppercase tracking-wider">Specialisatie</span>
+                                <span class="font-semibold text-indigo-300">Cybersecurity &amp; Infrastructuur</span>
                                 <span class="block text-[11px] text-zinc-400 mt-0.5">Veilige webarchitectuur</span>
                             </div>
                             <div class="col-span-2 sm:col-span-1 bg-zinc-950/60 p-3 rounded-xl border border-zinc-800/60">
-                                <span class="block text-zinc-500 text-[11px] uppercase tracking-wider">Laadsnelheid</span>
+                                <span class="block text-zinc-400 text-[11px] uppercase tracking-wider">Laadsnelheid</span>
                                 <span class="font-semibold text-emerald-400">&lt; 1 Seconde</span>
                                 <span class="block text-[11px] text-zinc-400 mt-0.5">Google Core Web Vitals 100</span>
                             </div>
@@ -107,12 +119,12 @@
                 <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mt-1 text-zinc-100">Alles-in-één weboplossing voor jouw zaak</h2>
                 <p class="text-zinc-400 text-sm sm:text-base mt-2 max-w-2xl">Geen ingewikkeld technisch jargon of losse facturen van tien verschillende partijen. Ik verzorg jouw online aanwezigheid van A tot Z.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Dienst 1: Webdesign -->
-                <div class="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-7 flex flex-col justify-between hover:border-indigo-500/50 transition-all group">             
+                <!-- Dienst 1 -->
+                <div class="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-7 flex flex-col justify-between hover:border-indigo-500/50 transition-all group">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-300 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
                             01
                         </div>
                         <h3 class="text-xl font-bold text-zinc-100 mb-2.5">Webdesign op Maat</h3>
@@ -121,54 +133,54 @@
                         </p>
                     </div>
                     <ul class="text-xs text-zinc-300 space-y-2.5 border-t border-zinc-800/80 pt-5">
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Laadtijd onder 1 seconde</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Mobielvriendelijk & responsive</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Lokale SEO & Google Bedrijfsprofiel ready</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Direct contactformulier & WhatsApp knop</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Laadtijd onder 1 seconde</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Mobielvriendelijk &amp; responsive</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Lokale SEO &amp; Google Bedrijfsprofiel ready</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Direct contactformulier &amp; WhatsApp knop</li>
                     </ul>
                 </div>
-      
-                <!-- Dienst 2: Webhosting & Domein -->
-                <div class="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-7 flex flex-col justify-between hover:border-indigo-500/50 transition-all group">             
+
+                <!-- Dienst 2 -->
+                <div class="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-7 flex flex-col justify-between hover:border-indigo-500/50 transition-all group">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-300 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
                             02
                         </div>
-                        <h3 class="text-xl font-bold text-zinc-100 mb-2.5">Zorgeloze Webhosting & Domein</h3>
+                        <h3 class="text-xl font-bold text-zinc-100 mb-2.5">Zorgeloze Webhosting &amp; Domein</h3>
                         <p class="text-zinc-400 text-sm leading-relaxed mb-6">
                             Snelle, betrouwbare cloud hosting en het volledige beheer van jouw <code class="text-indigo-300">.be</code> domeinnaam. Inclusief professionele e-mailadressen en continue SSL-beveiliging.
                         </p>
                     </div>
                     <ul class="text-xs text-zinc-300 space-y-2.5 border-t border-zinc-800/80 pt-5">
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Inclusief .be domeinregistratie & DNS</li> 
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Gratis SSL-beveiliging (groen slotje)</li> 
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Zakelijke e-mail (info@jouwzaak.be)</li> 
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> 99,9% gegarandeerde uptime & monitoring</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Inclusief .be domeinregistratie &amp; DNS</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Gratis SSL-beveiliging (groen slotje)</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Zakelijke e-mail (info@jouwzaak.be)</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> 99,9% gegarandeerde uptime &amp; monitoring</li>
                     </ul>
                 </div>
-      
-                <!-- Dienst 3: Onderhoud & Ontzorging -->
+
+                <!-- Dienst 3 -->
                 <div class="bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-7 flex flex-col justify-between hover:border-indigo-500/50 transition-all group">
-                    <div> 
-                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-300 mb-5 font-bold text-base group-hover:scale-105 transition-transform">
                             03
                         </div>
-                        <h3 class="text-xl font-bold text-zinc-100 mb-2.5">Onderhoud & Snelle Aanpassingen</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed mb-6"> 
+                        <h3 class="text-xl font-bold text-zinc-100 mb-2.5">Onderhoud &amp; Snelle Aanpassingen</h3>
+                        <p class="text-zinc-400 text-sm leading-relaxed mb-6">
                             Wil je nieuwe foto's toevoegen, een tekst aanpassen of prijzen wijzigen? Eén simpel mailtje of WhatsAppje en het staat binnen 24 tot 48 uur online.
                         </p>
                     </div>
                     <ul class="text-xs text-zinc-300 space-y-2.5 border-t border-zinc-800/80 pt-5">
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Snelle content-updates zonder uurtje-factuurtje</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Automatische dagelijkse/wekelijkse back-ups</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Eén vast aanspreekpunt via WhatsApp of telefoon</li>
-                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold">✓</span> Geen wachttijden bij logge supportafdelingen</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Snelle content-updates zonder uurtje-factuurtje</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Automatische dagelijkse/wekelijkse back-ups</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Eén vast aanspreekpunt via WhatsApp of telefoon</li>
+                        <li class="flex items-center gap-2"><span class="text-emerald-400 font-bold" aria-hidden="true">✓</span> Geen wachttijden bij logge supportafdelingen</li>
                     </ul>
                 </div>
             </div>
         </section>
 
-        <!-- WAAROM PURE CODE SECTIE -->
+        <!-- WAAROM PURE CODE -->
         <section id="waarom-code" class="py-16 px-6 max-w-6xl mx-auto border-t border-zinc-900">
             <div class="mb-12">
                 <span class="text-xs font-semibold text-indigo-400 uppercase tracking-widest">Het Verschil</span>
@@ -177,15 +189,13 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Voordeel 1 -->
-                <div class="bg-zinc-900/40 border border-zinc-800/70 rounded-2xl p-6 hover:bg-zinc-900/70 transition-colors">   
+                <div class="bg-zinc-900/40 border border-zinc-800/70 rounded-2xl p-6 hover:bg-zinc-900/70 transition-colors">
                     <h3 class="font-bold text-zinc-100 text-base mb-2">Onverslaanbare Snelheid</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
                         Pure code laadt in minder dan 1 seconde. Bezoekers haken niet af en Google geeft snelle sites automatisch een voorkeurspositie in de zoekresultaten.
                     </p>
                 </div>
 
-                <!-- Voordeel 2 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/70 rounded-2xl p-6 hover:bg-zinc-900/70 transition-colors">
                     <h3 class="font-bold text-zinc-100 text-base mb-2">Nooit Meer Gehackt</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
@@ -193,7 +203,6 @@
                     </p>
                 </div>
 
-                <!-- Voordeel 3 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/70 rounded-2xl p-6 hover:bg-zinc-900/70 transition-colors">
                     <h3 class="font-bold text-zinc-100 text-base mb-2">100% Maatwerk Design</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
@@ -201,7 +210,6 @@
                     </p>
                 </div>
 
-                <!-- Voordeel 4 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/70 rounded-2xl p-6 hover:bg-zinc-900/70 transition-colors">
                     <h3 class="font-bold text-zinc-100 text-base mb-2">Direct Persoonlijk Contact</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
@@ -220,28 +228,25 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
-                <!-- Stap 1 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-7 relative">
-                    <span class="text-4xl font-black text-indigo-500/20 mb-2 block">01</span>
+                    <span class="text-4xl font-black text-indigo-500/30 mb-2 block" aria-hidden="true">01</span>
                     <h3 class="text-lg font-bold text-zinc-100 mb-2">Vrijblijvend Gesprek</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
                         We bespreken kort jouw zaak, diensten en doelgroep (telefonisch, via WhatsApp of bij een koffie). Je vertelt wat je nodig hebt en ik denk direct met je mee.
                     </p>
                 </div>
 
-                <!-- Stap 2 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-7 relative">
-                    <span class="text-4xl font-black text-indigo-500/20 mb-2 block">02</span>
-                    <h3 class="text-lg font-bold text-zinc-100 mb-2">Ontwerp & Live Preview</h3>
+                    <span class="text-4xl font-black text-indigo-500/30 mb-2 block" aria-hidden="true">02</span>
+                    <h3 class="text-lg font-bold text-zinc-100 mb-2">Ontwerp &amp; Live Preview</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
                         Ik ga aan de slag en bouw een werkende concept-preview van je website. Je test de site op je eigen smartphone en we sturen bij waar gewenst.
                     </p>
                 </div>
 
-                <!-- Stap 3 -->
                 <div class="bg-zinc-900/40 border border-zinc-800/80 rounded-2xl p-7 relative">
-                    <span class="text-4xl font-black text-indigo-500/20 mb-2 block">03</span>
-                    <h3 class="text-lg font-bold text-zinc-100 mb-2">Livegang & Zorgeloos Beheer</h3>
+                    <span class="text-4xl font-black text-indigo-500/30 mb-2 block" aria-hidden="true">03</span>
+                    <h3 class="text-lg font-bold text-zinc-100 mb-2">Livegang &amp; Zorgeloos Beheer</h3>
                     <p class="text-xs text-zinc-400 leading-relaxed">
                         Ik koppel je domeinnaam, stel je zakelijke e-mail in en zet de site live. Vanaf dan neem ik alle hosting, beveiliging en updates voor mijn rekening.
                     </p>
@@ -262,7 +267,7 @@
                 <div class="group bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-8 hover:border-indigo-500/50 transition-all flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 uppercase tracking-wider">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-indigo-500/10 text-indigo-300 border border-indigo-500/20 uppercase tracking-wider">
                                 Klantensite • Verhuur
                             </span>
                             <span class="text-xs text-emerald-400 font-medium flex items-center gap-1.5">
@@ -285,8 +290,8 @@
                             <span class="text-xs px-2.5 py-1 bg-zinc-800/60 rounded-md text-zinc-300 font-mono">&lt; 1s Laadtijd</span>
                         </div>
                         <div class="flex items-center justify-between">
-                            <a href="https://lucasdep14.github.io/VDM-Productions/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-zinc-200 inline-flex items-center gap-1 group-hover:text-indigo-400 transition-colors group cursor-pointer">
-                                Bekijk site &rarr;
+                            <a href="https://lucasdep14.github.io/VDM-Productions/" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-zinc-200 inline-flex items-center gap-1 group-hover:text-indigo-400 transition-colors cursor-pointer">
+                                Bekijk site <span class="sr-only">(opent in nieuw tabblad)</span>&rarr;
                             </a>
                         </div>
                     </div>
@@ -296,7 +301,7 @@
                 <div class="group bg-zinc-900/50 border border-zinc-800/80 rounded-2xl p-8 hover:border-indigo-500/50 transition-all flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-4">
-                            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 uppercase tracking-wider">
+                            <span class="text-xs font-semibold px-2.5 py-1 rounded-md bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 uppercase tracking-wider">
                                 Technische Webapplicatie
                             </span>
                             <span class="text-xs text-zinc-400 font-medium">
@@ -318,7 +323,6 @@
                             <span class="text-xs px-2.5 py-1 bg-zinc-800/60 rounded-md text-zinc-300 font-mono">Data Security</span>
                             <span class="text-xs px-2.5 py-1 bg-zinc-800/60 rounded-md text-zinc-300 font-mono">Role-based Auth</span>
                         </div>
-                        
                     </div>
                 </div>
             </div>
@@ -328,11 +332,11 @@
         <section id="contact" class="py-16 px-6 max-w-6xl mx-auto border-t border-zinc-900 mb-12">
             <div class="bg-gradient-to-b from-zinc-900/80 to-zinc-900/40 border border-zinc-800 rounded-3xl p-8 sm:p-12 relative overflow-hidden">
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-                    
-                    <!-- CONTACT -->
+
+                    <!-- CONTACT INFO -->
                     <div class="lg:col-span-5 flex flex-col justify-between">
                         <div>
-                            <span class="text-xs font-semibold text-indigo-400 uppercase tracking-widest">Contact & Offerte</span>
+                            <span class="text-xs font-semibold text-indigo-400 uppercase tracking-widest">Contact &amp; Offerte</span>
                             <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight mt-1 text-zinc-100">Vragen over je website of hosting? Ontdek de opties.</h2>
                             <p class="text-zinc-400 text-sm mt-3 leading-relaxed">
                                 Heb je nog geen website, is je huidige site verouderd of zoek je betrouwbare webhosting met een vast aanspreekpunt? Neem gerust vrijblijvend contact op.
@@ -341,45 +345,45 @@
 
                         <div class="space-y-4 my-8">
                             <a href="mailto:lucasdepoortere14@gmail.com" class="flex items-center gap-3 p-3.5 rounded-xl bg-zinc-950/70 border border-zinc-800/80 hover:border-indigo-500/50 transition-colors group">
-                                <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold text-sm">
-                                     ✉
+                                <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-300 flex items-center justify-center font-bold text-sm" aria-hidden="true">
+                                    ✉
                                 </div>
                                 <div>
-                                    <span class="block text-xs text-zinc-500">Stuur een e-mail</span>
+                                    <span class="block text-xs text-zinc-400">Stuur een e-mail</span>
                                     <span class="text-sm font-semibold text-zinc-200 group-hover:text-indigo-400 transition-colors">lucasdepoortere14@gmail.com</span>
                                 </div>
                             </a>
 
                             <a href="https://wa.me/32479092950?text=Dag%20Lucas%2C%20ik%20heb%20interesse%20in%20een%20website%20of%20hosting." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3 p-3.5 rounded-xl bg-zinc-950/70 border border-zinc-800/80 hover:border-emerald-500/50 transition-colors group">
-                                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center">
+                                <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center" aria-hidden="true">
                                     <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
                                         <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
                                     </svg>
                                 </div>
                                 <div class="flex-1">
-                                    <span class="block text-xs text-zinc-500">Stuur een WhatsApp of bel</span>
+                                    <span class="block text-xs text-zinc-400">Stuur een WhatsApp of bel</span>
                                     <span class="text-sm font-semibold text-zinc-200 group-hover:text-emerald-400 transition-colors">0479 09 29 50</span>
                                 </div>
                                 <span class="hidden sm:inline-block text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 font-medium">WhatsApp</span>
                             </a>
 
                             <div class="flex items-center gap-3 p-3.5 rounded-xl bg-zinc-950/70 border border-zinc-800/80">
-                                <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center font-bold text-sm">
+                                <div class="w-10 h-10 rounded-lg bg-indigo-500/10 text-indigo-300 flex items-center justify-center font-bold text-sm" aria-hidden="true">
                                     📍
                                 </div>
                                 <div>
-                                    <span class="block text-xs text-zinc-500">Regio & Werkgebied</span>
+                                    <span class="block text-xs text-zinc-400">Regio &amp; Werkgebied</span>
                                     <span class="text-sm font-semibold text-zinc-200">West-Vlaanderen (op afstand in heel Vlaanderen)</span>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="p-4 rounded-xl bg-indigo-500/5 border border-indigo-500/15 text-xs text-zinc-400">
+                        <div class="p-4 rounded-xl bg-indigo-500/5 border border-indigo-500/15 text-xs text-zinc-300">
                             <strong>Vrijblijvende preview:</strong> Vertel me jouw activiteit of stuur de link van je huidige website, en ik toon je hoe een razendsnelle one-pager er voor jou kan uitzien.
                         </div>
                     </div>
 
-                    <!-- FORMULIER (Formspree) -->
+                    <!-- FORMULIER -->
                     <div class="lg:col-span-7 bg-zinc-950/80 border border-zinc-800/90 rounded-2xl p-6 sm:p-8">
                         <form id="contact-form" action="https://formspree.io/f/xjywekqg" method="POST" class="space-y-4">
                             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
@@ -387,28 +391,28 @@
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
                                     <label for="naam" class="block text-xs font-semibold text-zinc-300 mb-1.5">Jouw naam <span class="text-indigo-400">*</span></label>
-                                    <input id="naam" name="naam" type="text" required placeholder="bv. Thomas Dupont" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:border-indigo-500 transition-colors">
+                                    <input id="naam" name="naam" type="text" required placeholder="bv. Thomas Dupont" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-indigo-500 transition-colors">
                                 </div>
                                 <div>
                                     <label for="email" class="block text-xs font-semibold text-zinc-300 mb-1.5">E-mailadres <span class="text-indigo-400">*</span></label>
-                                    <input id="email" name="email" type="email" required placeholder="naam@bedrijf.be" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:border-indigo-500 transition-colors">
+                                    <input id="email" name="email" type="email" required placeholder="naam@bedrijf.be" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-indigo-500 transition-colors">
                                 </div>
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
                                     <label for="bedrijf" class="block text-xs font-semibold text-zinc-300 mb-1.5">Bedrijfsnaam of activiteit</label>
-                                    <input id="bedrijf" name="bedrijf" type="text" placeholder="bv. Dakwerken Dupont" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:border-indigo-500 transition-colors">
+                                    <input id="bedrijf" name="bedrijf" type="text" placeholder="bv. Dakwerken Dupont" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-indigo-500 transition-colors">
                                 </div>
                                 <div>
                                     <label for="huidige-website" class="block text-xs font-semibold text-zinc-300 mb-1.5">Huidige website (indien van toepassing)</label>
-                                    <input id="huidige-website" name="huidige_website" type="text" placeholder="bv. www.mijnbedrijf.be" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:border-indigo-500 transition-colors">
+                                    <input id="huidige-website" name="huidige_website" type="text" placeholder="bv. www.mijnbedrijf.be" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-indigo-500 transition-colors">
                                 </div>
                             </div>
 
                             <div>
                                 <label for="bericht" class="block text-xs font-semibold text-zinc-300 mb-1.5">Waarmee kan ik je helpen? <span class="text-indigo-400">*</span></label>
-                                <textarea id="bericht" name="bericht" rows="4" required placeholder="Vertel kort over je plannen of wensen (nieuwe website, hosting, aanpassingen...)" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-600 focus:outline-none focus:border-indigo-500 transition-colors"></textarea>
+                                <textarea id="bericht" name="bericht" rows="4" required placeholder="Vertel kort over je plannen of wensen (nieuwe website, hosting, aanpassingen...)" class="w-full bg-zinc-900 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-indigo-500 transition-colors"></textarea>
                             </div>
 
                             <button type="submit" class="w-full py-3.5 bg-indigo-600 hover:bg-indigo-500 disabled:opacity-60 disabled:cursor-not-allowed text-white font-semibold rounded-xl transition-all shadow-lg shadow-indigo-600/20 text-sm">
@@ -416,8 +420,8 @@
                             </button>
 
                             <p id="form-status" role="status" aria-live="polite" class="text-center text-sm min-h-[1.25rem]"></p>
-                            
-                            <p class="text-center text-[11px] text-zinc-500 mt-2">
+
+                            <p class="text-center text-[11px] text-zinc-400 mt-2">
                                 Binnen 24 uur persoonlijk antwoord • Geen spam of opdringerige verkoop
                             </p>
                         </form>
@@ -429,23 +433,23 @@
     </main>
 
     <!-- FOOTER -->
-    <footer class="border-t border-zinc-900 py-10 px-6 text-zinc-500 text-xs">
+    <footer class="border-t border-zinc-900 py-10 px-6 text-zinc-400 text-xs">
         <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <div class="flex items-center gap-3">
-                <img src="images/logo.svg" alt="Lucas Depoortere Logo" class="w-6 h-6 opacity-80">
+                <img src="images/logo.svg" alt="Lucas Depoortere Logo" width="24" height="24" class="w-6 h-6 opacity-80">
                 <p>&copy; 2026 Lucas Depoortere • Student-Zelfstandige Webdesign &amp; Webhosting</p>
             </div>
             <div class="flex items-center gap-6">
-                <a href="#over-mij" class="hover:text-zinc-300 transition-colors">Over mij</a>
-                <a href="#diensten" class="hover:text-zinc-300 transition-colors">Diensten</a>
-                <a href="#projecten" class="hover:text-zinc-300 transition-colors">Realisaties</a>
-                <a href="#contact" class="hover:text-zinc-300 transition-colors">Contact</a>
-                <a href="voorwaarden.html" class="hover:text-zinc-300 transition-colors underline decoration-zinc-700 underline-offset-4">Voorwaarden</a>
+                <a href="#over-mij" class="hover:text-zinc-200 transition-colors">Over mij</a>
+                <a href="#diensten" class="hover:text-zinc-200 transition-colors">Diensten</a>
+                <a href="#projecten" class="hover:text-zinc-200 transition-colors">Realisaties</a>
+                <a href="#contact" class="hover:text-zinc-200 transition-colors">Contact</a>
+                <a href="voorwaarden.html" class="hover:text-zinc-200 transition-colors underline decoration-zinc-700 underline-offset-4">Voorwaarden</a>
             </div>
         </div>
     </footer>
 
-    <!-- FORMULIER VERSTUREN VIA FORMSPREE (blijft op de pagina) -->
+    <!-- FORMULIER VERSTUREN VIA FORMSPREE -->
     <script>
         const form = document.getElementById('contact-form');
         const statusEl = document.getElementById('form-status');
