@@ -1,0 +1,548 @@
+:root {
+    --bg: #1a130d;
+    --bg2: #251a11;
+    --ink: #f0e4cb;
+    --mute: #b9a98a;
+    --malt: #d9962b;
+    --hop: #9bb043;
+    --line: #3d2d1e
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif
+}
+
+h1,
+h2,
+h3,
+.logo {
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.15;
+    margin: 0 0 .6em
+}
+
+h1 {
+    font-size: 2.4rem
+}
+
+h2 {
+    font-size: 1.7rem
+}
+
+h3 {
+    font-size: 1.15rem
+}
+
+p {
+    margin: 0 0 1em;
+    max-width: 62ch
+}
+
+a {
+    color: var(--malt)
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--hop);
+    outline-offset: 2px
+}
+
+.wrap {
+    padding: 0 1.25rem;
+    max-width: 68rem;
+    margin: 0 auto
+}
+
+section {
+    padding: 2.5rem 0
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line)
+}
+
+header .wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 3.5rem
+}
+
+.logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+    margin: 0
+}
+
+.logo::before {
+    content: "";
+    display: inline-block;
+    width: .7em;
+    height: .7em;
+    border-radius: 50% 0;
+    background: var(--hop);
+    margin-right: .45em
+}
+
+.menu {
+    background: none;
+    border: 1px solid var(--line);
+    color: var(--ink);
+    padding: .45rem .8rem;
+    border-radius: .4rem;
+    font: inherit;
+    cursor: pointer
+}
+
+nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--bg2);
+    border-bottom: 1px solid var(--line)
+}
+
+nav.open {
+    display: block
+}
+
+nav a {
+    display: block;
+    padding: .9rem 1.25rem;
+    color: var(--ink);
+    text-decoration: none;
+    border-top: 1px solid var(--line)
+}
+
+nav a[aria-current] {
+    color: var(--malt);
+    font-weight: 700
+}
+
+.hero {
+    padding: 3.5rem 0 3rem;
+    background: radial-gradient(ellipse at 80% 0, #5a3a14 0, transparent 60%), var(--bg)
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: var(--mute)
+}
+
+.hero h1 {
+    font-size: 3rem
+}
+
+.btn {
+    display: inline-block;
+    background: var(--malt);
+    color: #1a130d;
+    padding: .8rem 1.4rem;
+    border-radius: .4rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin: .4rem .5rem .4rem 0
+}
+
+.btn.alt {
+    background: none;
+    border: 2px solid var(--malt);
+    color: var(--malt)
+}
+
+.ph {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4/3;
+    background: repeating-linear-gradient(45deg, var(--bg2), var(--bg2) .8rem, #2d2015 .8rem, #2d2015 1.6rem);
+    border: 1px dashed var(--mute);
+    border-radius: .4rem;
+    color: var(--mute);
+    font-size: .9rem;
+    text-align: center;
+    padding: .5rem
+}
+
+.ph.wide {
+    aspect-ratio: 16/9;
+    margin-bottom: 1.5rem
+}
+
+.ph.sq {
+    aspect-ratio: 1
+}
+
+.grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(2, 1fr);
+    list-style: none;
+    padding: 0;
+    margin: 0
+}
+
+.grid.one {
+    grid-template-columns: 1fr
+}
+
+.card {
+    background: var(--bg2);
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    padding: .8rem
+}
+
+.card h3 {
+    margin: .7rem 0 .2rem
+}
+
+.card p {
+    color: var(--mute);
+    font-size: .95rem;
+    margin: 0
+}
+
+.alt-bg {
+    background: var(--bg2)
+}
+
+footer {
+    border-top: 1px solid var(--line);
+    padding: 2rem 0;
+    color: var(--mute);
+    font-size: .95rem
+}
+
+footer p {
+    margin: 0 0 .6rem
+}
+
+form {
+    display: grid;
+    gap: 1rem;
+    max-width: 32rem
+}
+
+label {
+    display: grid;
+    gap: .3rem
+}
+
+input,
+textarea {
+    font: inherit;
+    padding: .7rem;
+    border-radius: .4rem;
+    border: 1px solid var(--mute);
+    background: var(--bg2);
+    color: var(--ink)
+}
+
+.hours {
+    list-style: none;
+    padding: 0;
+    max-width: 22rem
+}
+
+.hours li {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--line);
+    padding: .5rem 0
+}
+
+@media (min-width:48em) {
+    h1 {
+        font-size: 3.4rem
+    }
+
+    h2 {
+        font-size: 2.1rem
+    }
+
+    .hero h1 {
+        font-size: 4.6rem
+    }
+
+    section {
+        padding: 4rem 0
+    }
+
+    .hero {
+        padding: 6rem 0 5rem
+    }
+
+    .menu {
+        display: none
+    }
+
+    nav {
+        display: block;
+        position: static;
+        background: none;
+        border: 0
+    }
+
+    nav a {
+        display: inline-block;
+        border: 0;
+        padding: .4rem .7rem
+    }
+
+    header .wrap {
+        height: 4.2rem
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 1.25rem
+    }
+
+    .grid.three {
+        grid-template-columns: repeat(3, 1fr)
+    }
+
+    .split {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: center
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+}
+
+.banner {
+    background: linear-gradient(rgba(26, 19, 13, .4), var(--bg)), var(--img) center/cover;
+    min-height: 14rem;
+    display: flex;
+    align-items: flex-end;
+    padding: 3rem 0 1.5rem
+}
+
+.banner.big {
+    min-height: 78svh;
+    padding-bottom: 3rem
+}
+
+.banner h1 {
+    margin: 0 0 .3em
+}
+
+.banner p {
+    color: var(--ink);
+    font-size: 1.15rem;
+    margin-bottom: 1rem
+}
+
+.pill {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem
+}
+
+.pill a {
+    display: block;
+    padding: .4rem .9rem;
+    border: 1px solid var(--line);
+    border-radius: 2rem;
+    color: var(--ink);
+    text-decoration: none;
+    background: var(--bg2)
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-img.wide {
+    aspect-ratio: 16/9;
+    object-fit: cover
+}
+
+.beer {
+    display: grid;
+    gap: 1rem;
+    background: var(--bg2);
+    border: 1px solid var(--line);
+    border-radius: .5rem;
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+    scroll-margin-top: 5rem
+}
+
+.beer img {
+    width: 100%;
+    max-height: 24rem;
+    object-fit: contain;
+    background: var(--bg);
+    border-radius: .3rem
+}
+
+.beer h2 {
+    margin: 0 0 .4em
+}
+
+dl.spec {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: .25rem 1rem;
+    margin: 0
+}
+
+dl.spec dt {
+    color: var(--mute)
+}
+
+dl.spec dd {
+    margin: 0
+}
+
+.tl {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.5rem;
+    border-left: 2px solid var(--malt)
+}
+
+.tl li {
+    padding: 0 0 1.5rem 1.25rem
+}
+
+.tl b {
+    display: block;
+    font: 700 1.35rem Georgia, serif;
+    color: var(--malt)
+}
+
+.pic {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: .4rem;
+    margin: .5rem 0 1rem
+}
+
+.gal {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: .5rem;
+    margin: 1rem 0
+}
+
+.gal img {
+    width: 100%;
+    border-radius: .3rem;
+    display: block
+}
+
+.plist {
+    list-style: none;
+    padding: 0;
+    margin: .5rem 0 1rem
+}
+
+.plist li {
+    padding: .6rem 0;
+    border-bottom: 1px solid var(--line)
+}
+
+.plist span {
+    display: block;
+    color: var(--mute);
+    font-size: .92rem
+}
+
+details {
+    border-bottom: 1px solid var(--line);
+    padding: .3rem 0
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 700;
+    padding: .6rem 0
+}
+
+time {
+    color: var(--mute);
+    font-size: .9rem
+}
+
+.post {
+    border-bottom: 1px solid var(--line);
+    padding: 1rem 0
+}
+
+.post h2 {
+    font-size: 1.25rem;
+    margin: .2rem 0 .4rem
+}
+
+.post p {
+    margin: 0;
+    color: var(--mute)
+}
+
+.note {
+    background: var(--bg2);
+    border-left: 4px solid var(--hop);
+    padding: 1rem;
+    margin: 1rem 0
+}
+
+.soc {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.2rem;
+    margin: .5rem 0
+}
+
+@media (min-width:48em) {
+    .beer {
+        grid-template-columns: 14rem 1fr;
+        gap: 1.5rem
+    }
+
+    .gal {
+        grid-template-columns: repeat(4, 1fr)
+    }
+
+    .banner {
+        min-height: 18rem
+    }
+}
