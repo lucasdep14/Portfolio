@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="nl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woefkeshoeve | Liefdevol Hondentrimsalon in Wevelgem</title>
+    <meta name="description" content="Woefkeshoeve is hét warme hondentrimsalon in Wevelgem (Koningstraat 14). Liefdevolle 1-op-1 vachtverzorging, knippen, scheren, wassen en puppywenning. 5.0★ op Google.">
+    
+    <!-- Google Fonts: Fraunces (elegant serif voor titels) & Plus Jakarta Sans (modern, warm sans-serif voor tekst) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome voor subtiele iconen -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuratie met het warme kleurenpalet van de foto -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: {
+                            50: '#FDFBF7',
+                            100: '#FAF7F2',
+                            200: '#F3ECE1',
+                            300: '#E6DAC8',
+                        },
+                        caramel: {
+                            400: '#C98E5B',
+                            500: '#B67B48',
+                            600: '#9E6334',
+                            700: '#7D4B24',
+                        },
+                        espresso: {
+                            800: '#3D2F2A',
+                            900: '#2C221E',
+                        },
+                        sage: {
+                            100: '#EBF0EC',
+                            600: '#5A7362',
+                            700: '#465B4D',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Fraunces', 'Georgia', 'serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(44, 34, 30, 0.08)',
+                        'warm': '0 20px 50px -12px rgba(182, 123, 72, 0.18)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtiele custom styling voor animaties en scroll-gedrag */
+        body {
+            background-color: #FAF7F2;
+            color: #2C221E;
+            overflow-x: hidden;
+        }
+        
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF7F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D5C5B3;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #B67B48;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-caramel-500 selection:text-white">
+
+    <!-- Top Info Bar (subtiel op desktop) -->
+    <div class="hidden md:block bg-espresso-900 text-cream-200 text-xs py-2">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-caramel-400"></i>
+                    Koningstraat 14, 8560 Wevelgem
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-regular fa-clock text-caramel-400"></i>
+                    Ma – Zo: 09:00 – 17:00 (op afspraak)
+                </span>
+            </div>
+            <div class="flex items-center space-x-5">
+                <a href="tel:0471304753" class="hover:text-caramel-400 transition flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-phone text-caramel-400"></i> 0471 30 47 53
+                </a>
+                <a href="https://www.facebook.com/p/Trimsalon-Woefkeshoeve-100095374430511/?locale=nl_BE" target="_blank" rel="noopener noreferrer" class="hover:text-caramel-400 transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-facebook text-caramel-400"></i> Volg op Facebook
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigatiebalk -->
+    <header id="navbar" class="sticky top-0 z-50 bg-cream-100/90 backdrop-blur-md border-b border-cream-300/70 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-2xl bg-caramel-500 text-white flex items-center justify-center shadow-md group-hover:bg-caramel-600 transition-colors">
+                        <!-- Custom Pootafdruk & Schaar SVG -->
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="4" r="2"/>
+                            <circle cx="18" cy="8" r="2"/>
+                            <circle cx="20" cy="16" r="2"/>
+                            <path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.84 1.045Q6.52 17.48 4.46 16.84A3.5 3.5 0 0 1 5.5 10Z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl font-bold text-espresso-900 tracking-tight block leading-none">Woefkeshoeve</span>
+                        <span class="text-[11px] uppercase tracking-widest text-caramel-600 font-semibold">Hondentrimsalon</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center space-x-8 text-sm font-medium text-espresso-800">
+                    <a href="#over-ons" class="hover:text-caramel-600 transition py-2">Over ons</a>
+                    <a href="#diensten" class="hover:text-caramel-600 transition py-2">Diensten</a>
+                    <a href="#werkwijze" class="hover:text-caramel-600 transition py-2">Werkwijze</a>
+                    <a href="#reviews" class="hover:text-caramel-600 transition py-2">Reviews</a>
+                    <a href="#contact" class="hover:text-caramel-600 transition py-2">Contact & Locatie</a>
+                </nav>
+
+                <!-- CTA & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:0471304753" class="hidden sm:inline-flex items-center justify-center w-10 h-10 rounded-full bg-cream-200 text-espresso-900 hover:bg-caramel-500 hover:text-white transition" title="Bel Woefkeshoeve">
+                        <i class="fa-solid fa-phone text-sm"></i>
+                    </a>
+                    <a href="#contact" class="inline-flex items-center gap-2 bg-caramel-500 hover:bg-caramel-600 text-white text-sm font-semibold px-5 py-3 rounded-full shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>Afspraak maken</span>
+                    </a>
+                    
+                    <!-- Hamburger knop mobiel -->
+                    <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-espresso-900 hover:bg-cream-200 focus:outline-none" aria-label="Menu openen">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobiel Uitklapmenu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-cream-50 border-b border-cream-300 px-6 pt-3 pb-6 space-y-3 shadow-lg">
+            <a href="#over-ons" class="mobile-link block py-2.5 text-base font-medium text-espresso-900 hover:text-caramel-600 border-b border-cream-200">Over ons</a>
+            <a href="#diensten" class="mobile-link block py-2.5 text-base font-medium text-espresso-900 hover:text-caramel-600 border-b border-cream-200">Diensten</a>
+            <a href="#werkwijze" class="mobile-link block py-2.5 text-base font-medium text-espresso-900 hover:text-caramel-600 border-b border-cream-200">Werkwijze</a>
+            <a href="#reviews" class="mobile-link block py-2.5 text-base font-medium text-espresso-900 hover:text-caramel-600 border-b border-cream-200">Reviews (5.0 ★)</a>
+            <a href="#contact" class="mobile-link block py-2.5 text-base font-medium text-espresso-900 hover:text-caramel-600">Contact & Locatie</a>
+            <div class="pt-3 flex flex-col sm:flex-row gap-3">
+                <a href="tel:0471304753" class="flex-1 text-center py-3 px-4 rounded-xl bg-cream-200 text-espresso-900 font-semibold text-sm">
+                    <i class="fa-solid fa-phone mr-2 text-caramel-600"></i> 0471 30 47 53
+                </a>
+                <a href="https://wa.me/32471304753" target="_blank" rel="noopener noreferrer" class="flex-1 text-center py-3 px-4 rounded-xl bg-sage-600 text-white font-semibold text-sm">
+                    <i class="fa-brands fa-whatsapp mr-2"></i> WhatsApp ons
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Sectie -->
+    <section class="relative pt-10 pb-20 lg:pt-16 lg:pb-28 overflow-hidden">
+        <!-- Subtiele decoratieve achtergrondvormen -->
+        <div class="absolute top-0 right-0 -z-10 w-[500px] h-[500px] bg-caramel-400/10 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4"></div>
+        <div class="absolute bottom-0 left-0 -z-10 w-[400px] h-[400px] bg-sage-600/10 rounded-full blur-3xl -translate-x-1/3 translate-y-1/4"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Linkerkolom: Tekst & CTA's -->
+                <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
+                    <!-- Google 5.0 Sterren Badge -->
+                    <a href="#reviews" class="inline-flex items-center gap-2.5 bg-white border border-cream-300 px-4 py-2 rounded-full shadow-sm hover:shadow-md transition group">
+                        <div class="flex items-center text-amber-500 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <span class="text-xs sm:text-sm font-bold text-espresso-900">5,0 / 5</span>
+                        <span class="text-xs text-espresso-800/75 border-l border-cream-300 pl-2.5 group-hover:text-caramel-600 transition">16 Google-reviews in Wevelgem</span>
+                    </a>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-espresso-900 leading-[1.12] tracking-tight">
+                        Liefdevolle vachtverzorging op maat van jouw <span class="text-caramel-600 italic font-normal">trouwe viervoeter</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-espresso-800/85 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welkom bij <strong>Woefkeshoeve</strong> in Wevelgem. In een rustige, huiselijke sfeer krijgt jouw hond alle tijd, geduld en persoonlijke 1-op-1 aandacht voor een gezonde, stralende vacht zonder stress.
+                    </p>
+
+                    <!-- Primaire en Secundaire Actieknoppen -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#afspraak-module" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-caramel-500 hover:bg-caramel-600 text-white font-semibold px-8 py-4 rounded-full shadow-warm hover:shadow-xl transition-all transform hover:-translate-y-0.5 text-base">
+                            <span>Maak een afspraak</span>
+                            <i class="fa-solid fa-arrow-right text-sm"></i>
+                        </a>
+                        <a href="#diensten" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-cream-200 text-espresso-900 border border-cream-300 font-semibold px-8 py-4 rounded-full transition text-base">
+                            <span>Bekijk diensten</span>
+                        </a>
+                    </div>
+
+                    <!-- Snelle voordelen onder knoppen -->
+                    <div class="pt-4 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 border-t border-cream-300/80">
+                        <div class="flex items-center gap-2 justify-center lg:justify-start">
+                            <span class="w-7 h-7 rounded-full bg-sage-100 text-sage-700 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-heart"></i>
+                            </span>
+                            <span class="text-xs sm:text-sm font-medium text-espresso-800">1-op-1 aandacht</span>
+                        </div>
+                        <div class="flex items-center gap-2 justify-center lg:justify-start">
+                            <span class="w-7 h-7 rounded-full bg-sage-100 text-sage-700 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-solid fa-scissors"></i>
+                            </span>
+                            <span class="text-xs sm:text-sm font-medium text-espresso-800">Alle rassen & doodles</span>
+                        </div>
+                        <div class="flex items-center gap-2 justify-center lg:justify-start">
+                            <span class="w-7 h-7 rounded-full bg-sage-100 text-sage-700 flex items-center justify-center text-xs shrink-0">
+                                <i class="fa-regular fa-calendar"></i>
+                            </span>
+                            <span class="text-xs sm:text-sm font-medium text-espresso-800">7 op 7 op afspraak</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rechterkolom: Meegestuurde afbeelding (image_479986.jpg) -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <!-- Decoratief kader achter de foto -->
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-caramel-500/25 via-cream-300/40 to-sage-600/20 rounded-[2.2rem] transform rotate-2"></div>
+                        
+                        <!-- Hoofdafbeelding container -->
+                        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border-4 border-white bg-cream-200 aspect-[3/4]">
+                            <img 
+                                src="images/hondenkapper.webp" 
+                                alt="Liefdevolle vachtverzorging van een Labradoodle bij Trimsalon Woefkeshoeve in Wevelgem" 
+                                class="w-full h-full object-cover object-center"
+                                onerror="this.onerror=null; this.src='https://placehold.co/600x800/E6DAC8/2C221E?text=Trimsalon+Woefkeshoeve';"
+                            >
+                            <!-- Subtiele gradient onderaan voor leesbaarheid van de badge -->
+                            <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-espresso-900/70 via-espresso-900/20 to-transparent"></div>
+                            
+                            <!-- Zwevende locatie/sfeer badge op foto -->
+                            <div class="absolute bottom-4 left-4 right-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-lg flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid fa-paw text-lg"></i>
+                                    </div>
+                                    <div>
+                                        <p class="text-xs font-bold text-espresso-900">Vakmanschap & Geduld</p>
+                                        <p class="text-[11px] text-espresso-800/75">Koningstraat 14, Wevelgem</p>
+                                    </div>
+                                </div>
+                                <span class="text-xs font-semibold bg-sage-100 text-sage-700 px-2.5 py-1 rounded-full">
+                                    Zonder stress
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Over Woefkeshoeve Sectie -->
+    <section id="over-ons" class="py-20 bg-white border-y border-cream-300/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+                
+                <!-- Links: Sfeerkaarten / Kernwaarden -->
+                <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div class="bg-cream-100 p-7 rounded-3xl border border-cream-300/70 space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-hand-holding-heart"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900">Rustige 1-op-1 aanpak</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed">
+                            Geen drukke wachtruimtes of blaffende honden naast elkaar. Jouw hond krijgt mijn volledige, onverdeelde aandacht van begin tot eind.
+                        </p>
+                    </div>
+
+                    <div class="bg-cream-100 p-7 rounded-3xl border border-cream-300/70 space-y-3 sm:translate-y-6">
+                        <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-award"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900">Zorg voor elke vacht</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed">
+                            Van weelderige krulvachten zoals Labradoodles en Poedels tot dubbelvachten, ruwharige en kortharige rassen: elke vacht krijgt de juiste techniek.
+                        </p>
+                    </div>
+
+                    <div class="bg-cream-100 p-7 rounded-3xl border border-cream-300/70 space-y-3">
+                        <div class="w-12 h-12 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-pump-soap"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900">Milde verzorgingsproducten</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed">
+                            We gebruiken uitsluitend zachte, huidvriendelijke hondenshampoos en conditioners die de natuurlijke beschermlaag van de huid respecteren.
+                        </p>
+                    </div>
+
+                    <div class="bg-cream-100 p-7 rounded-3xl border border-cream-300/70 space-y-3 sm:translate-y-6">
+                        <div class="w-12 h-12 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-xl">
+                            <i class="fa-regular fa-face-smile-beam"></i>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900">Op het tempo van je hond</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed">
+                            Is je viervoeter wat zenuwachtig of is het een jonge pup? We nemen extra pauzes en belonen positief zodat trimmen een fijn moment wordt.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Rechts: Verhaal -->
+                <div class="lg:col-span-6 space-y-6 lg:pl-6">
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest text-caramel-600 bg-caramel-500/10 px-3.5 py-1.5 rounded-full">
+                        Over Woefkeshoeve
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900 leading-tight">
+                        Waar liefde voor dieren en vakkundige vachtverzorging samenkomen
+                    </h2>
+                    <p class="text-espresso-800/85 leading-relaxed">
+                        Een bezoek aan het trimsalon hoeft voor een hond helemaal geen spannende of stressvolle ervaring te zijn. Bij <strong>Woefkeshoeve</strong> aan de Koningstraat in Wevelgem draait alles om vertrouwen, rust en kwaliteit.
+                    </p>
+                    <p class="text-espresso-800/85 leading-relaxed">
+                        Voor elke trimbeurt bekijken we samen de conditie van de vacht en luister ik naar jouw wensen als baasje. Of het nu gaat om een volledige knipbeurt, het zorgvuldig ontwollen van een dikke ondervacht, of een eerste kennismaking voor jouw puppy: ik zorg ervoor dat jouw hond zich veilig voelt en weer fris, klitvrij en gelukkig naar huis wandelt.
+                    </p>
+                    <div class="pt-2 flex flex-wrap items-center gap-6">
+                        <a href="#contact" class="inline-flex items-center gap-2 font-semibold text-caramel-600 hover:text-caramel-700 transition group">
+                            <span>Plan een kennismaking of trimbeurt</span>
+                            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Diensten Sectie -->
+    <section id="diensten" class="py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-caramel-600 bg-caramel-500/10 px-3.5 py-1.5 rounded-full">
+                    Onze Behandelingen
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900">
+                    Verzorging op maat van elke vacht
+                </h2>
+                <p class="text-espresso-800/80">
+                    Elke hond is uniek. Daarom stemmen we iedere behandeling volledig af op het vachttype, de huid en het karakter van jouw viervoeter.
+                </p>
+            </div>
+
+            <!-- 5 Diensten Kaarten Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 reveal">
+                
+                <!-- Dienst 1 -->
+                <div class="bg-white rounded-3xl p-8 border border-cream-300/80 shadow-soft hover:shadow-warm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-2xl group-hover:bg-caramel-500 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-scissors"></i>
+                            </div>
+                            <span class="text-xs font-semibold bg-cream-200 text-espresso-800 px-3 py-1 rounded-full">Meest gekozen</span>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900 mb-3">Volledige Vachtverzorging: Knippen & Modelleren</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed mb-6">
+                            Vakkundig met de schaar in model knippen, ideaal voor krulvachten (zoals Labradoodles, Goldendoodles en Poedels) en langharige rassen. Inclusief wassen, droogblazen, borstelen, oren reinigen en nagels knippen.
+                        </p>
+                    </div>
+                    
+                </div>
+
+                <!-- Dienst 2 -->
+                <div class="bg-white rounded-3xl p-8 border border-cream-300/80 shadow-soft hover:shadow-warm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-2xl group-hover:bg-caramel-500 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900 mb-3">Scheren & Grondig Ontwollen</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed mb-6">
+                            Professioneel scheren op de gewenste lengte volgens rasstandaard of wens van het baasje. Voor honden met een dikke ondervacht verwijderen we zorgvuldig de losse onderwol zodat de huid weer vrij kan ademen.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dienst 3 -->
+                <div class="bg-white rounded-3xl p-8 border border-cream-300/80 shadow-soft hover:shadow-warm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-caramel-500/15 text-caramel-600 flex items-center justify-center text-2xl group-hover:bg-caramel-500 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-bath"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900 mb-3">Wassen, Föhnen & Borstelen</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed mb-6">
+                            Een heerlijk verzorgend bad met milde, voedende hondenshampoo, gevolgd door rustig droogblazen en klitvrij uitborstelen. Ideaal als onderhoudsbeurt tussen twee knip- of scheerbeurten door.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dienst 4 -->
+                <div class="bg-white rounded-3xl p-8 border border-cream-300/80 shadow-soft hover:shadow-warm transition-all duration-300 flex flex-col justify-between group">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-sage-100 text-sage-700 flex items-center justify-center text-2xl group-hover:bg-sage-600 group-hover:text-white transition-colors">
+                                <i class="fa-solid fa-paw"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-xl font-bold text-espresso-900 mb-3">Nagelverzorging & Hygiëne</h3>
+                        <p class="text-sm text-espresso-800/80 leading-relaxed mb-6">
+                            Korte verzorgingsafspraak voor het veilig knippen van de nagels, het zacht reinigen van de oren, en het vrijmaken van de haartjes tussen de voetzooltjes en rond de oogjes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Dienst 5 -->
+                <div class="bg-white rounded-3xl p-8 border border-cream-300/80 shadow-soft hover:shadow-warm transition-all duration-300 flex flex-col justify-between group md:col-span-2 lg:col-span-2 bg-gradient-to-br from-white to-cream-100">
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center h-full">
+                        <div class="md:col-span-8 space-y-3">
+                            <div class="inline-flex items-center gap-2 bg-sage-100 text-sage-700 text-xs font-bold px-3 py-1 rounded-full">
+                                <i class="fa-solid fa-seedling"></i> Voor pups tot 6 maanden
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-espresso-900">Puppywenning: Een zachte eerste start</h3>
+                            <p class="text-sm text-espresso-800/80 leading-relaxed">
+                                Jong geleerd is oud gedaan! Tijdens een speelse, korte kennismaking went jouw puppy op eigen tempo aan de trimtafel, het geluid van de föhn, de borstel en het vrijknippen van de oogjes en pootjes. Zo bouwen we meteen een positieve associatie op voor de rest van zijn leven.
+                            </p>
+                        </div>
+                        <div class="md:col-span-4 flex flex-col justify-end">
+                            <button onclick="selectServiceAndScroll('Puppywenning')" class="w-full py-3.5 px-5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white font-semibold text-sm transition shadow-sm flex items-center justify-center gap-2">
+                                <span>Plan puppywenning</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Werkwijze Sectie -->
+    <section id="werkwijze" class="py-20 bg-espresso-900 text-cream-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-caramel-400 bg-caramel-500/15 px-3.5 py-1.5 rounded-full">
+                    Zo gaan we te werk
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">
+                    In 4 rustige stappen naar een stralende vacht
+                </h2>
+                <p class="text-cream-200/80 text-sm sm:text-base">
+                    Geen haastwerk, maar een doordachte en liefdevolle routine waarbij het welzijn van jouw hond altijd op nummer één staat.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 reveal">
+                <!-- Stap 1 -->
+                <div class="bg-espresso-800/70 border border-cream-300/10 rounded-3xl p-7 relative">
+                    <span class="font-serif text-4xl font-bold text-caramel-400/40 block mb-4">01</span>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Kennismaking & Vachtcheck</h3>
+                    <p class="text-sm text-cream-200/75 leading-relaxed">
+                        Bij aankomst mag je hond eerst rustig rondsnuffelen. We bespreken jouw wensen en controleren de huid en vacht op eventuele klitten.
+                    </p>
+                </div>
+
+                <!-- Stap 2 -->
+                <div class="bg-espresso-800/70 border border-cream-300/10 rounded-3xl p-7 relative">
+                    <span class="font-serif text-4xl font-bold text-caramel-400/40 block mb-4">02</span>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Warm Bad & Verzorging</h3>
+                    <p class="text-sm text-cream-200/75 leading-relaxed">
+                        Met aangenaam warm water en een verzorgende shampoo die past bij zijn vachttype wordt je viervoeter heerlijk gewassen en gemasseerd.
+                    </p>
+                </div>
+
+                <!-- Stap 3 -->
+                <div class="bg-espresso-800/70 border border-cream-300/10 rounded-3xl p-7 relative">
+                    <span class="font-serif text-4xl font-bold text-caramel-400/40 block mb-4">03</span>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Drogen & Modelleren</h3>
+                    <p class="text-sm text-cream-200/75 leading-relaxed">
+                        We blazen de vacht zorgvuldig droog en brengen deze met schaar of tondeuse nauwkeurig in model, met oog voor elk detail.
+                    </p>
+                </div>
+
+                <!-- Stap 4 -->
+                <div class="bg-espresso-800/70 border border-cream-300/10 rounded-3xl p-7 relative">
+                    <span class="font-serif text-4xl font-bold text-caramel-400/40 block mb-4">04</span>
+                    <h3 class="font-serif text-xl font-bold text-white mb-2">Afwerking & Knuffel</h3>
+                    <p class="text-sm text-cream-200/75 leading-relaxed">
+                        Nageltjes, oortjes en voetzooltjes worden netjes bijgewerkt. Daarna volgt een dikke knuffel en een lekker koekje!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Klantbeoordelingen Sectie (5.0 / 5 op Google) -->
+    <section id="reviews" class="py-20 bg-white border-t border-cream-300/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal">
+                <div class="space-y-3 max-w-xl">
+                    <span class="inline-block text-xs font-bold uppercase tracking-widest text-caramel-600 bg-caramel-500/10 px-3.5 py-1.5 rounded-full">
+                        Ervaringen van baasjes
+                    </span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso-900">
+                        Beoordeeld met 5,0 op 5 sterren
+                    </h2>
+                </div>
+
+                <!-- Google Score Samenvatting Kaart -->
+                <div class="bg-cream-100 border border-cream-300 px-6 py-4 rounded-2xl flex items-center gap-4 self-start md:self-auto">
+                    <div class="w-12 h-12 rounded-xl bg-white shadow-sm flex items-center justify-center text-2xl font-serif font-bold text-espresso-900">
+                        5.0
+                    </div>
+                    <div>
+                        <div class="flex items-center text-amber-500 text-sm mb-0.5">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-xs font-semibold text-espresso-800">Gebaseerd op 16 Google-reviews</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Representatieve Klantquotes -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7 reveal">
+                
+                <!-- Review 1 -->
+                <div class="bg-cream-100 rounded-3xl p-8 border border-cream-300/70 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex text-amber-500 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-espresso-800/50 font-medium">Google Review</span>
+                        </div>
+                        <p class="text-sm text-espresso-800/90 leading-relaxed italic">
+                            "Super vriendelijke en geduldige ontvangst! Onze Labradoodle ziet er weer prachtig uit en is met heel veel liefde en rust geknipt. Een echte aanrader in Wevelgem."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-cream-300/70">
+                        <div class="w-10 h-10 rounded-full bg-caramel-500/20 text-caramel-700 font-bold flex items-center justify-center text-sm">
+                            L
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-espresso-900">Lien V.</p>
+                            <p class="text-xs text-espresso-800/65">Baasje van een Labradoodle</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-cream-100 rounded-3xl p-8 border border-cream-300/70 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex text-amber-500 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-espresso-800/50 font-medium">Google Review</span>
+                        </div>
+                        <p class="text-sm text-espresso-800/90 leading-relaxed italic">
+                            "Heel tevreden over Woefkeshoeve! Er wordt echt tijd genomen voor de hond zonder enige stress. Alles wordt netjes afgewerkt en je merkt meteen de passie voor dieren."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-cream-300/70">
+                        <div class="w-10 h-10 rounded-full bg-sage-100 text-sage-700 font-bold flex items-center justify-center text-sm">
+                            K
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-espresso-900">Koen D.</p>
+                            <p class="text-xs text-espresso-800/65">Tevreden klant uit Wevelgem</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-cream-100 rounded-3xl p-8 border border-cream-300/70 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div class="flex text-amber-500 text-xs gap-0.5">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                            </div>
+                            <span class="text-xs text-espresso-800/50 font-medium">Google Review</span>
+                        </div>
+                        <p class="text-sm text-espresso-800/90 leading-relaxed italic">
+                            "Voor onze pup was het de eerste keer naar het trimsalon en hij werd zo liefdevol op zijn gemak gesteld. Hij kwam heel vrolijk en heerlijk ruikend weer naar buiten!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-cream-300/70">
+                        <div class="w-10 h-10 rounded-full bg-caramel-500/20 text-caramel-700 font-bold flex items-center justify-center text-sm">
+                            S
+                        </div>
+                        <div>
+                            <p class="text-sm font-bold text-espresso-900">Sarah M.</p>
+                            <p class="text-xs text-espresso-800/65">Puppywenning</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact, Openingsuren & Kaart Sectie -->
+    <section id="contact" class="py-20 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
+                
+                <!-- Linkerkolom: Bedrijfsgegevens & Openingsuren -->
+                <div class="lg:col-span-5 bg-white rounded-3xl p-8 sm:p-10 border border-cream-300/80 shadow-soft flex flex-col justify-between space-y-8">
+                    <div class="space-y-6">
+                        <div>
+                            <span class="inline-block text-xs font-bold uppercase tracking-widest text-caramel-600 bg-caramel-500/10 px-3.5 py-1.5 rounded-full mb-3">
+                                Contact & Locatie
+                            </span>
+                            <h2 class="font-serif text-3xl font-bold text-espresso-900">
+                                Kom langs bij Woefkeshoeve
+                            </h2>
+                        </div>
+
+                        <div class="space-y-5">
+                            <!-- Adres -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-cream-100 text-caramel-600 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-location-dot text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-sm text-espresso-900">Adres</h3>
+                                    <p class="text-sm text-espresso-800/85 mt-0.5">Koningstraat 14, 8560 Wevelgem</p>
+                                </div>
+                            </div>
+
+                            <!-- Telefoon & WhatsApp -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-cream-100 text-caramel-600 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-phone text-lg"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-sm text-espresso-900">Telefoon & WhatsApp</h3>
+                                    <div class="flex flex-wrap items-center gap-3 mt-1">
+                                        <a href="tel:0471304753" class="text-sm font-bold text-caramel-600 hover:underline">0471 30 47 53</a>
+                                        <a href="https://wa.me/32471304753" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold bg-sage-100 text-sage-700 px-3 py-1 rounded-full hover:bg-sage-600 hover:text-white transition">
+                                            <i class="fa-brands fa-whatsapp"></i> WhatsApp bericht
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Openingsuren -->
+                            <div class="flex items-start gap-4">
+                                <div class="w-11 h-11 rounded-2xl bg-cream-100 text-caramel-600 flex items-center justify-center shrink-0 mt-0.5">
+                                    <i class="fa-regular fa-clock text-lg"></i>
+                                </div>
+                                <div class="w-full">
+                                    <h3 class="font-bold text-sm text-espresso-900">Openingsuren (op afspraak)</h3>
+                                    <div class="mt-1.5 space-y-1 text-sm text-espresso-800/85">
+                                        <div class="flex justify-between py-1 border-b border-cream-200">
+                                            <span>Maandag – Vrijdag</span>
+                                            <span class="font-semibold text-espresso-900">09:00 – 17:00</span>
+                                        </div>
+                                        <div class="flex justify-between py-1">
+                                            <span>Zaterdag – Zondag</span>
+                                            <span class="font-semibold text-espresso-900">09:00 – 17:00</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Facebook Link -->
+                    <div class="pt-4 border-t border-cream-200">
+                        <a href="https://www.facebook.com/p/Trimsalon-Woefkeshoeve-100095374430511/?locale=nl_BE" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-between p-4 rounded-2xl bg-cream-100 hover:bg-cream-200 transition group">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-[#1877F2]/10 text-[#1877F2] flex items-center justify-center text-xl">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-bold text-espresso-900">Trimsalon Woefkeshoeve</p>
+                                    <p class="text-xs text-espresso-800/70">Bekijk foto's & updates op Facebook</p>
+                                </div>
+                            </div>
+                            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-espresso-800/60 group-hover:text-caramel-600 transition"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Rechterkolom: Google Maps Embed van Koningstraat 14, 8560 Wevelgem -->
+                <div class="lg:col-span-7 rounded-3xl overflow-hidden shadow-soft border border-cream-300/80 min-h-[380px] lg:min-h-full bg-cream-200 relative">
+                    <iframe 
+                        title="Locatie Woefkeshoeve - Koningstraat 14, 8560 Wevelgem"
+                        src="https://maps.google.com/maps?q=Koningstraat%2014,%208560%20Wevelgem,%20Belgium&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        class="w-full h-full min-h-[380px] border-0" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-espresso-900 text-cream-200 pt-14 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-10 border-b border-cream-300/15">
+                <!-- Kolom 1: Merk -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-xl bg-caramel-500 text-white flex items-center justify-center">
+                            <i class="fa-solid fa-paw"></i>
+                        </div>
+                        <div>
+                            <span class="font-serif text-xl font-bold text-white block leading-none">Woefkeshoeve</span>
+                            <span class="text-[10px] uppercase tracking-widest text-caramel-400 font-semibold">Hondentrimsalon Wevelgem</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-cream-200/75 max-w-xs leading-relaxed">
+                        Liefdevolle, persoonlijke 1-op-1 vachtverzorging voor elke hond in Wevelgem en omstreken.
+                    </p>
+                </div>
+
+                <!-- Kolom 2: Snelle Links -->
+                <div class="space-y-3">
+                    <h4 class="font-serif text-base font-bold text-white">Snelle navigatie</h4>
+                    <ul class="space-y-2 text-sm text-cream-200/75">
+                        <li><a href="#over-ons" class="hover:text-caramel-400 transition">Over Woefkeshoeve</a></li>
+                        <li><a href="#diensten" class="hover:text-caramel-400 transition">Onze diensten</a></li>
+                        <li><a href="#reviews" class="hover:text-caramel-400 transition">Klantbeoordelingen (5.0 ★)</a></li>
+                        <li><a href="#contact" class="hover:text-caramel-400 transition">Contact & Openingsuren</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolom 3: Contact -->
+                <div class="space-y-3">
+                    <h4 class="font-serif text-base font-bold text-white">Contactgegevens</h4>
+                    <ul class="space-y-2.5 text-sm text-cream-200/75">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-location-dot text-caramel-400 w-4"></i>
+                            <span>Koningstraat 14, 8560 Wevelgem</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-caramel-400 w-4"></i>
+                            <a href="tel:0471304753" class="hover:text-white transition">0471 30 47 53</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-regular fa-clock text-caramel-400 w-4"></i>
+                            <span>Ma – Zo: 09:00 – 17:00 (op afspraak)</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-facebook text-caramel-400 w-4"></i>
+                            <a href="https://www.facebook.com/p/Trimsalon-Woefkeshoeve-100095374430511/?locale=nl_BE" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">Facebookpagina</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-cream-200/50">
+                <p>&copy; <span id="current-year"></span> Woefkeshoeve – Hondentrimsalon Wevelgem. Alle rechten voorbehouden.</p>
+                <p>Met liefde verzorgd in Wevelgem </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Zwevende WhatsApp knop onderaan rechts voor snelle mobiele & desktop toegang -->
+    <a href="https://wa.me/32471304753" target="_blank" rel="noopener noreferrer" aria-label="Stuur een WhatsApp bericht naar Woefkeshoeve" class="fixed bottom-5 right-5 z-40 bg-sage-600 hover:bg-sage-700 text-white w-14 h-14 rounded-full shadow-xl flex items-center justify-center text-2xl transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript voor interactiviteit, prijsindicatie, WhatsApp-koppeling en scroll-animaties -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Huidig jaar in footer
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+
+            // Mobiel menu toggle
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // Scroll Reveal Animaties
+            const revealElements = document.querySelectorAll('.reveal');
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                revealElements.forEach(el => {
+                    const elementTop = el.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - 80) {
+                        el.classList.add('active');
+                    }
+                });
+            };
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); // Direct bij laden checken
+
+            // Interactieve Prijsindicatie & Afspraak Module
+            let selectedSize = 'Klein (< 10 kg)';
+            const sizeButtons = document.querySelectorAll('.size-btn');
+            const serviceSelect = document.getElementById('service-select');
+            const priceEstimateEl = document.getElementById('price-estimate');
+            const durationEstimateEl = document.getElementById('duration-estimate');
+
+            // Richtprijzen matrix (indicatief voor een trimsalon in Vlaanderen)
+            const pricingMatrix = {
+                'Volledige Vachtverzorging (Knippen & Modelleren)': {
+                    'Klein (< 10 kg)': { price: '€ 55 – € 70', duration: 'ca. 1,5 à 2 uur' },
+                    'Middel (10 - 25 kg)': { price: '€ 70 – € 90', duration: 'ca. 2 à 2,5 uur' },
+                    'Groot (> 25 kg)': { price: '€ 90 – € 120+', duration: 'ca. 2,5 à 3,5 uur' }
+                },
+                'Scheren & Ontwollen': {
+                    'Klein (< 10 kg)': { price: '€ 50 – € 65', duration: 'ca. 1,5 uur' },
+                    'Middel (10 - 25 kg)': { price: '€ 65 – € 85', duration: 'ca. 2 uur' },
+                    'Groot (> 25 kg)': { price: '€ 85 – € 115', duration: 'ca. 2,5 à 3 uur' }
+                },
+                'Wassen, Föhnen & Borstelen': {
+                    'Klein (< 10 kg)': { price: '€ 35 – € 45', duration: 'ca. 1 uur' },
+                    'Middel (10 - 25 kg)': { price: '€ 45 – € 60', duration: 'ca. 1 à 1,5 uur' },
+                    'Groot (> 25 kg)': { price: '€ 60 – € 80', duration: 'ca. 1,5 à 2 uur' }
+                },
+                'Nagelverzorging & Hygiëne': {
+                    'Klein (< 10 kg)': { price: '€ 15 – € 20', duration: 'ca. 15 – 20 min' },
+                    'Middel (10 - 25 kg)': { price: '€ 15 – € 25', duration: 'ca. 15 – 25 min' },
+                    'Groot (> 25 kg)': { price: '€ 20 – € 25', duration: 'ca. 20 – 30 min' }
+                },
+                'Puppywenning': {
+                    'Klein (< 10 kg)': { price: '€ 25 – € 35', duration: 'ca. 30 – 45 min' },
+                    'Middel (10 - 25 kg)': { price: '€ 30 – € 40', duration: 'ca. 45 min' },
+                    'Groot (> 25 kg)': { price: '€ 35 – € 45', duration: 'ca. 45 – 60 min' }
+                }
+            };
+
+            function updateEstimate() {
+                const service = serviceSelect.value;
+                const info = pricingMatrix[service]?.[selectedSize] || { price: 'Op aanvraag', duration: 'Op maat' };
+                priceEstimateEl.textContent = info.price;
+                durationEstimateEl.textContent = `Richtduur: ${info.duration} • Exacte prijs afhankelijk van vachtconditie.`;
+            }
+
+            sizeButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    sizeButtons.forEach(b => {
+                        b.classList.remove('active', 'border-2', 'border-caramel-500', 'bg-caramel-500/10');
+                        b.classList.add('border', 'border-cream-300', 'bg-cream-50');
+                    });
+                    btn.classList.remove('border', 'border-cream-300', 'bg-cream-50');
+                    btn.classList.add('active', 'border-2', 'border-caramel-500', 'bg-caramel-500/10');
+                    selectedSize = btn.getAttribute('data-size');
+                    updateEstimate();
+                });
+            });
+
+            serviceSelect.addEventListener('change', updateEstimate);
+
+            // Helper om WhatsApp bericht op te bouwen
+            function buildWhatsAppUrl() {
+                const ownerName = document.getElementById('owner-name').value.trim() || 'Niet ingevuld';
+                const dogBreed = document.getElementById('dog-breed').value.trim() || 'Niet ingevuld';
+                const ownerPhone = document.getElementById('owner-phone').value.trim() || 'Niet ingevuld';
+                const preferredDay = document.getElementById('preferred-day').value.trim() || 'In overleg';
+                const notes = document.getElementById('extra-notes').value.trim();
+                const service = serviceSelect.value;
+
+                let message = `Hallo Woefkeshoeve! 🐾 Ik wil graag een afspraak aanvragen:\n\n`;
+                message += `• Naam: ${ownerName}\n`;
+                message += `• Hond & ras: ${dogBreed}\n`;
+                message += `• Grootte: ${selectedSize}\n`;
+                message += `• Behandeling: ${service}\n`;
+                message += `• Voorkeursmoment: ${preferredDay}\n`;
+                message += `• Telefoon: ${ownerPhone}\n`;
+                if (notes) {
+                    message += `• Opmerking: ${notes}\n`;
+                }
+
+                return `https://wa.me/32471304753?text=${encodeURIComponent(message)}`;
+            }
+
+            // Direct versturen via WhatsApp knop
+            document.getElementById('whatsapp-submit-btn').addEventListener('click', () => {
+                const url = buildWhatsAppUrl();
+                window.open(url, '_blank', 'noopener,noreferrer');
+            });
+
+            // Formulier bevestiging (zonder alert)
+            const bookingForm = document.getElementById('booking-form');
+            const confirmationBox = document.getElementById('confirmation-box');
+            const confirmationSummary = document.getElementById('confirmation-summary');
+            const directWaLink = document.getElementById('direct-wa-link');
+
+            bookingForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const ownerName = document.getElementById('owner-name').value.trim();
+                const dogBreed = document.getElementById('dog-breed').value.trim();
+                const service = serviceSelect.value;
+
+                confirmationSummary.innerHTML = `Beste <strong>${ownerName}</strong>, we hebben je voorkeuren voor <strong>${dogBreed}</strong> (${selectedSize} – <em>${service}</em>) klaargezet. Klik hieronder om je aanvraag meteen via WhatsApp te verzenden of bel ons op <strong>0471 30 47 53</strong> om het tijdstip vast te leggen.`;
+                directWaLink.href = buildWhatsAppUrl();
+
+                bookingForm.classList.add('hidden');
+                confirmationBox.classList.remove('hidden');
+            });
+
+            window.resetBookingForm = () => {
+                bookingForm.reset();
+                confirmationBox.classList.add('hidden');
+                bookingForm.classList.remove('hidden');
+            };
+
+            // Functie vanuit dienstenkaarten om dienst te selecteren en naar formulier te scrollen
+            window.selectServiceAndScroll = (serviceName) => {
+                serviceSelect.value = serviceName;
+                updateEstimate();
+                if (confirmationBox && !confirmationBox.classList.contains('hidden')) {
+                    window.resetBookingForm();
+                }
+                document.getElementById('afspraak-module').scrollIntoView({ behavior: 'smooth' });
+            };
+        });
+    </script>
+
+<!-- 
+  WATERMERK & PREVIEW BANNER VOOR KLANTEN 
+-->
+
+<div id="preview-banner" style="position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 99999; width: calc(100% - 32px); max-width: 600px; background: rgba(9, 9, 11, 0.95); backdrop-filter: blur(12px); border: 1px solid rgba(99, 102, 241, 0.4); border-radius: 16px; padding: 12px 18px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: system-ui, -apple-system, sans-serif; color: #f4f4f5;">
+  <div style="display: flex; align-items: center; gap: 10px;">
+    <div style="width: 8px; height: 8px; border-radius: 50%; background: #06b6d4; box-shadow: 0 0 10px #06b6d4;"></div>
+    <div>
+      <div style="font-size: 12px; font-weight: 700; color: #ffffff; letter-spacing: 0.3px;">INTERACTIEVE PREVIEW • CONCEPT</div>
+      <div style="font-size: 11px; color: #a1a1aa;">Eigendom van Lucas Depoortere Webdesign en Hosting</div>
+    </div>
+  </div>
+  <a href="https://wa.me/32479092950" target="_blank" style="font-size: 11px; font-weight: 600; background: #6366f1; color: #ffffff; padding: 6px 12px; border-radius: 8px; text-decoration: none; white-space: nowrap; transition: background 0.2s;">
+    Feedback Sturen &rarr;
+  </a>
+</div>
+
+</body>
+</html>
