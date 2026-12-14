@@ -1,0 +1,29 @@
+[
+  {
+    "date": "2026-12-14",
+    "shape": "Grootboek Ledger",
+    "theme": "custom",
+    "axes": "light/grotesk-sans/cool",
+    "hero": "asymmetric 7/5 ledger split",
+    "nav": "edge-aligned",
+    "footer": "colophon",
+    "imagery": "photographs, library 2, cool muted",
+    "photos": [
+      "Spiralbinderücken_--_2022_--_9722.jpg",
+      "Fountain_pen_writing_(literacy).jpg"
+    ],
+    "entry": "index.html",
+    "fingerprint": "asymmetric-ledger",
+    "sections": [
+      "Hero",
+      "Switcher",
+      "Statement",
+      "Timeline",
+      "ContactBand",
+      "Colophon"
+    ],
+    "signature": "direct bel- en mailgrootboek met kopieeracties en KBO-dossier zonder formulier",
+    "waived": [],
+    "prompt": "vanessabogaert.be strak financieel koel lichtgrijs marineblauw geen contactformulier"
+  }
+]
