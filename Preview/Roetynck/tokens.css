@@ -1,0 +1,82 @@
+:root {
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 144px;
+
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.5rem;
+  --text-display-s: clamp(2.125rem, 3.2vw + 0.75rem, 3.25rem);
+  --text-display: clamp(2.5rem, 4.2vw + 0.85rem, 4.5rem);
+  --text-section: clamp(2.25rem, 2.6vw + 1.1rem, 3.35rem);
+  --text-title: clamp(1.375rem, 0.8vw + 1rem, 1.75rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.25rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --color-error: oklch(52% 0.19 27);
+  --color-success: oklch(46% 0.11 146);
+
+  --container: 1400px;
+  --gutter: 56px;
+  --gap-columns: 32px;
+  --section-gap-s: 120px;
+  --section-gap: 144px;
+  --section-gap-l: 168px;
+  --banner-height: 76px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  --color-paper: oklch(95.8% 0.008 148);
+  --color-paper-2: oklch(92.4% 0.011 148);
+  --color-paper-3: oklch(88.2% 0.014 148);
+  --color-panel: oklch(21.5% 0.024 148);
+  --color-panel-2: oklch(26.5% 0.024 148);
+  --color-panel-ink: oklch(94.5% 0.009 148);
+  --color-panel-muted: oklch(78% 0.014 148);
+  --color-panel-rule: oklch(34% 0.024 148);
+
+  --color-ink: oklch(20.5% 0.022 148);
+  --color-ink-2: oklch(34.5% 0.020 148);
+  --color-muted: oklch(45.5% 0.018 148);
+  --color-rule: oklch(82.5% 0.014 148);
+
+  --color-accent: oklch(35.5% 0.088 142);
+  --color-accent-hover: oklch(29% 0.080 142);
+  --color-accent-ink: oklch(96.5% 0.008 148);
+  --color-focus: oklch(40% 0.115 142);
+
+  --font-display: "Castoro", ui-serif, Georgia, serif;
+  --font-body: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: "Castoro", ui-serif, Georgia, serif;
+
+  --radius-card: 2px;
+  --radius-input: 2px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-card: none;
+  --tracking-display: -0.02em;
+}
