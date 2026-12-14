@@ -1,0 +1,84 @@
+/* Hallmark · v2.0.0 · genre: editorial · theme: tremmery-bespoke (warm-paper, deep-charcoal, burnt-terracotta) · signature: 2px terracotta legal-margin rule */
+/* Critique: Warm paper and deep charcoal anchor the 1964 family law heritage; burnt terracotta (#C44817) modernizes tremmery.be's original #E95E26 at WCAG AA contrast with quiet chrome and zero form friction. */
+
+:root {
+  /* Neutral warm-paper ramp */
+  --bg-paper: #F7F6F2;
+  --bg-surface: #FDFCFA;
+  --bg-surface-alt: #EFECE6;
+  --bg-surface-hover: #E7E2D9;
+  --bg-ink-panel: #1F1C19;
+  --bg-ink-panel-raised: #2A2622;
+
+  /* Text roles (3 roles on light, 2 on dark) */
+  --ink-primary: #1F1C19;
+  --ink-secondary: #544B42;
+  --ink-muted: #6C6257;
+  --ink-on-dark: #F7F6F2;
+  --ink-on-dark-muted: #C7BFB5;
+
+  /* Refined Tremmery terracotta accent (modernized from #E95E26 for >= 4.7:1 contrast) */
+  --accent: #C44817;
+  --accent-hover: #A63B11;
+  --accent-soft: #F7E8E1;
+  --accent-ink-on-dark: #E87A4D;
+  --ink-on-accent: #FDFCFA;
+
+  /* Semantic & hairline borders */
+  --border-hairline: rgba(31, 28, 25, 0.11);
+  --border-strong: rgba(31, 28, 25, 0.22);
+  --border-on-dark: rgba(247, 246, 242, 0.14);
+  --backdrop-scrim: rgba(25, 22, 19, 0.56);
+  --success: #25613E;
+  --success-soft: #E5F2EA;
+
+  /* Shadows (neutral, soft, restrained) */
+  --shadow-subtle: 0 1px 2px rgba(31, 28, 25, 0.05);
+  --shadow-modal: 0 20px 48px rgba(31, 28, 25, 0.18);
+  --shadow-bar: 0 -4px 16px rgba(31, 28, 25, 0.08);
+
+  /* Typography */
+  --font-display: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Type scale */
+  --text-xs: 0.8125rem;   /* 13px */
+  --text-sm: 0.875rem;    /* 14px */
+  --text-base: 1rem;      /* 16px */
+  --text-md: 1.125rem;    /* 18px */
+  --text-lg: 1.375rem;    /* 22px */
+  --text-xl: 1.75rem;     /* 28px */
+  --text-2xl: clamp(1.875rem, 2.8vw, 2.5rem);
+  --text-hero: clamp(2.25rem, 4vw, 3.375rem);
+
+  /* 4px spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  /* Layout */
+  --container-max: 1200px;
+  --header-height: 76px;
+  --gutter: clamp(20px, 4vw, 40px);
+
+  /* Nested radii */
+  --radius-sm: 4px;
+  --radius-control: 6px;
+  --radius-card: 10px;
+  --radius-panel: 14px;
+
+  /* Motion (one easing curve, restrained durations) */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-base: 240ms;
+  --dur-enter: 420ms;
+}
